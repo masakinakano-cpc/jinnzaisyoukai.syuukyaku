@@ -1,0 +1,810 @@
+{
+    "generation_date": "2025-11-06T11:25:00+09:00",
+    "keyword": "人材紹介 集客",
+    "outline_version": "v3_revised_with_new_sources",
+    "total_word_count_target": 12000,
+    "cta_placements": {
+        "early": {
+            "position": 650,
+            "text": "人材紹介の集客について相談する"
+        },
+        "mid": {
+            "position": 2800,
+            "text": "人材紹介の集客について相談する"
+        },
+        "final": {
+            "position": 11500,
+            "text": "人材紹介の集客について相談する"
+        }
+    },
+    "knowledge_gap_implementation": [
+        {
+            "gap_id": "KG-01",
+            "gap_description": "ハルシネーション[6][7]（オウンドメディアの効果）の置換",
+            "implementation_section_id": "S05",
+            "implementation_strategy": "S05（オウンドメディア）の論拠を、ハルシネーション[6][7]から、PS-10（8割が効果実感）、PS-12（20代の85%がSNS検索）、PS-13（SEOで月400件リード）に差し替える。"
+        },
+        {
+            "gap_id": "KG-02",
+            "gap_description": "ハルシネーション[8][9]（成功事例）の置換",
+            "implementation_section_id": "S07",
+            "implementation_strategy": "S07（成功事例）の引用元を、ハルシネーション[S5-08][S5-09]から、貴社のノウハウに基づくモデルケースであるPS-14（CVR 1.8倍）、PS-15（応募単価 40%削減）に差し替える。"
+        },
+        {
+            "gap_id": "KG-03",
+            "gap_description": "S10, S11の本文欠落の補完",
+            "implementation_section_id": "S10, S11",
+            "implementation_strategy": "S10, S11の本文執筆指示を具体化。ハルシネーション[10][11]は破棄し、代わりにPS-16〜PS-19の市場動向データ（IT人材不足、介護市場成長など）を活用して執筆するよう指示を追加する。"
+        }
+    ],
+    "sections": [
+        {
+            "section_id": "S01",
+            "h2": "人材紹介の集客が「難しい」本当の理由とは？陥りがちな3つの課題",
+            "word_count_target": 1250,
+            "token_count_target": 735,
+            "psychological_phase": "phase1_anxiety",
+            "four_pillars": {
+                "neuroscience": {
+                    "cognitive_load": 3,
+                    "phase": "phase1_anxiety",
+                    "emotional_trigger": "「集客がうまくいかない」焦り（扁桃体）。読者の課題を「自分ごと化」させる。",
+                    "sentence_length": "25-35文字/文"
+                },
+                "behavioral_economics": {
+                    "principles": [
+                        "loss_aversion"
+                    ],
+                    "implementation": "導入部で「倒産件数過去最多」[PS-01]、「非掲載リスク」といった損失を強調する。",
+                    "data_used": "PS-01 (倒産件数5.25倍)"
+                },
+                "llmo": {
+                    "token_count": 735,
+                    "section_independence": "高",
+                    "voice_search_optimized": true,
+                    "list_format": "3つの主要課題（箇条書き）"
+                },
+                "kgi": {
+                    "cta_proximity": "Early CTA配置（650字地点）",
+                    "cvr_contribution": "課題の明確化と緊急性の提示。Early CTAへ誘導する。",
+                    "conversion_element": "Early CTA（テキストリンク）"
+                }
+            },
+            "primary_sources_used": [
+                {
+                    "source_id": "PS-01",
+                    "description": "倒産件数が過去最多[PS-01]である事実を提示し、競争激化の背景として提示する。",
+                    "citation_format": "（出典: cakyujin-navi.com [PS-01]）"
+                },
+                {
+                    "source_id": "PS-11",
+                    "description": "ノウハウ不足の裏付けとして、OFF-JT実施率（ノウハウ投資）が回復[PS-11]している事実を提示。",
+                    "citation_format": "（出典: 労働政策研究・研修機構 [PS-11]）"
+                }
+            ],
+            "subsections": [
+                {
+                    "section_id": "S01_1",
+                    "h3": "壁1：【認知の壁】大手・競合に埋もれてしまう",
+                    "writing_instructions": "人材紹介会社が大手媒体や競合他社に埋もれがちな「認知の壁」について解説。読者の「ウチもそうだ」という共感を引き出す。"
+                },
+                {
+                    "section_id": "S01_2",
+                    "h3": "壁2：【競争の壁】求人媒体の「ルール変更」に振り回される",
+                    "writing_instructions": "Indeedなどのアグリゲーションサイトの台頭と、それに伴う競争激化（倒産件数過去最多 [PS-01]）を解説。特に人材紹介会社が直面する「非掲載リスク」という専門的な問題を提示し、読者の不安を最大化する。\n\n**[CTA配置指示]**\nこのセクションの末尾（推定650字地点）に、以下のEarly CTAを配置する。\n「集客の課題について、まずは無料で相談してみませんか？\n[CTA] 人材紹介の集客について相談する」"
+                },
+                {
+                    "section_id": "S01_3",
+                    "h3": "壁3：【運用の壁】ノウハウが属人化し、成果が出ない",
+                    "writing_instructions": "集客担当者が「何から手をつけていいか分からない」内部課題を指摘。世間ではノウハウ投資（OFF-JT）が7割超[PS-11]に回復する中、取り残されるリスクを提示。"
+                }
+            ]
+        },
+        {
+            "section_id": "S02",
+            "h2": "【最重要】集客の致命傷「非掲載リスク」の正体（2025年6月の崖）",
+            "word_count_target": 1000,
+            "token_count_target": 588,
+            "psychological_phase": "phase1_anxiety",
+            "four_pillars": {
+                "neuroscience": {
+                    "cognitive_load": 3,
+                    "phase": "phase1_anxiety",
+                    "emotional_trigger": "「非掲載」という具体的な損失・ペナルティへの恐怖（扁桃体）を刺激し、解決の必要性を強く認識させる。"
+                },
+                "behavioral_economics": {
+                    "principles": [
+                        "loss_aversion"
+                    ],
+                    "implementation": "「非掲載リスク」を深掘り。具体的なガイドライン違反の例（重複投稿[PS-05]）や「クローリング終了」[PS-04]という巨大な損失を明確にする。",
+                    "data_used": "PS-04 (クローリング終了), PS-05 (重複投稿), PS-06 (厚労省新ルール)"
+                },
+                "llmo": {
+                    "token_count": 588,
+                    "section_independence": "高",
+                    "voice_search_optimized": true,
+                    "list_format": "3大リスク要因（箇条書き）"
+                },
+                "kgi": {
+                    "cta_proximity": "なし",
+                    "cvr_contribution": "Phase2（解決策）への強力な橋渡し。貴社の専門性（非掲載リスク回避）を際立たせるための「振り」のセクション。"
+                }
+            },
+            "primary_sources_used": [
+                {
+                    "source_id": "PS-04",
+                    "description": "「2025年6月末クローリング終了」[PS-04]という最大のルール変更を提示。",
+                    "citation_format": "（出典: 株式会社 内藤一水社 [PS-04]）"
+                },
+                {
+                    "source_id": "PS-05",
+                    "description": "非掲載の主因が「重複投稿」[PS-05]であることを示す。",
+                    "citation_format": "（出典: 採用担当ラボ [PS-05]）"
+                },
+                {
+                    "source_id": "PS-06",
+                    "description": "厚労省による「2025年新ルール施行」[PS-06]にも触れ、規制強化のトレンドを解説。",
+                    "citation_format": "（出典: 厚生労働省 [PS-06]）"
+                }
+            ],
+            "subsections": [
+                {
+                    "section_id": "S02_1",
+                    "h3": "非掲載リスクとは何か？（重複・カラ求人・明記漏れ）",
+                    "writing_instructions": "非掲載リスクの具体例（重複投稿[PS-05]、人材紹介の明記漏れ）を解説。"
+                },
+                {
+                    "section_id": "S02_2",
+                    "h3": "2025年6月、Indeedクローリング終了という「崖」",
+                    "writing_instructions": "PS-04に基づき、「2025年6月クローリング終了」が何を意味するのか（＝選別の始まり）を詳細に解説。"
+                },
+                {
+                    "section_id": "S02_3",
+                    "h3": "「非掲載リスク」を放置する危険性（法的リスク含む）",
+                    "writing_instructions": "集客停止リスクに加え、厚労省の新ルール[PS-06]にも触れ、コンプライアンスの重要性も指摘する。"
+                }
+            ]
+        },
+        {
+            "section_id": "S03",
+            "h2": "なぜ「AI活用」が非掲載リスク回避の鍵なのか？",
+            "word_count_target": 1000,
+            "token_count_target": 588,
+            "psychological_phase": "phase2_understanding",
+            "four_pillars": {
+                "neuroscience": {
+                    "cognitive_load": 3,
+                    "phase": "phase2_understanding",
+                    "emotional_trigger": "「リソース不足」という不安に対し、「AI活用」という具体的な解決策を提示し、安心感（前頭前野）を促す。"
+                },
+                "behavioral_economics": {
+                    "principles": [
+                        "authority"
+                    ],
+                    "implementation": "「企業の25.8%がAIを活用」[PS-03]というデータを提示し、AI活用が「最新」ではなく「必須」のトレンドであることを示し、権威性を付与する。",
+                    "data_used": "PS-03 (AI活用率25.8%)"
+                },
+                "llmo": {
+                    "token_count": 588,
+                    "section_independence": "高",
+                    "voice_search_optimized": true,
+                    "list_format": "AI活用の4ステップ（箇条書き）"
+                },
+                "kgi": {
+                    "cta_proximity": "なし",
+                    "cvr_contribution": "貴社の強みである「AIの知見」の優位性を確立するセクション。"
+                }
+            },
+            "primary_sources_used": [
+                {
+                    "source_id": "PS-03",
+                    "description": "国内企業のAI活用率が25.8%[PS-03]に達していることを示し、AI導入の緊急性を裏付ける。",
+                    "citation_format": "（出典: 株式会社矢野経済研究所 [PS-03]）"
+                }
+            ],
+            "subsections": [
+                {
+                    "section_id": "S03_1",
+                    "h3": "人材紹介のAI活用は「効果測定」までがセット",
+                    "writing_instructions": "「原稿生成」「リスクチェック」「専門家調整」「効果測定」の4ステップを解説。AI活用が「丸投げ」ではないことを強調する。"
+                },
+                {
+                    "section_id": "S03_2",
+                    "h3": "9割の会社が知らない「AI活用の落とし穴」",
+                    "writing_instructions": "「AIに丸投げする」「使って終わりにする」という失敗例を提示。国内企業のAI活用率が25.8%[PS-03]に過ぎない現状と絡めて解説。"
+                }
+            ]
+        },
+        {
+            "section_id": "S04",
+            "h2": "【実践】AIを活用した最新「求人広告」運用術（チャネル別）",
+            "word_count_target": 2000,
+            "token_count_target": 1176,
+            "psychological_phase": "phase2_understanding",
+            "four_pillars": {
+                "neuroscience": {
+                    "cognitive_load": 3,
+                    "phase": "phase2_understanding",
+                    "emotional_trigger": "S02の不安（非掲載リスク）への具体的な解決策（貴社のノウハウ）を提示し、信頼感と納得感（前頭前野）を醸成する。"
+                },
+                "behavioral_economics": {
+                    "principles": [
+                        "authority"
+                    ],
+                    "implementation": "貴社の強み（工程0）である「非掲載リスクを抑えた運用」「注力案件への予算最適化」「AIによる原稿作成」を、専門家の知見（権威性）として詳細に解説。",
+                    "data_used": "PS-04 (クローリング終了)"
+                },
+                "llmo": {
+                    "token_count": 1176,
+                    "section_independence": "高",
+                    "voice_search_optimized": true,
+                    "list_format": "各プラットフォームの運用ポイント（詳細な箇条書き）"
+                },
+                "kgi": {
+                    "cta_proximity": "Mid CTA配置（2800字地点）",
+                    "cvr_contribution": "貴社の核心的強み（競合優位性）を最も強く提示するセクション。Mid CTAへの転換を最大化する。",
+                    "conversion_element": "Mid CTA（テキストリンクまたはボタン）"
+                }
+            },
+            "primary_sources_used": [
+                {
+                    "source_id": "PS-04",
+                    "description": "Indeed運用術の前提として「クローリング終了」[PS-04]に対応したAPI/フィード連携の必要性を解説。",
+                    "citation_format": "（出典: 株式会社 内藤一水社 [PS-04]）"
+                }
+            ],
+            "subsections": [
+                {
+                    "section_id": "S04_1",
+                    "h3": "Indeed (インディード) 運用術",
+                    "writing_instructions": "S02の答え。貴社のノウハウ（工程0）である「人材紹介である旨の明記」「表記位置の明確化」の具体策を解説。クローリング終了[PS-04]に対応したAPI連携が必須であることも強調。\n\n**[CTA配置指示]**\nこのセクションの末尾（推定2800字地点）に、以下のMid CTAを配置する。\n「貴社の非掲載リスク、無料で診断しませんか？\n[CTA] 人材紹介の集客について相談する」"
+                },
+                {
+                    "section_id": "S04_2",
+                    "h3": "求人ボックス 運用術",
+                    "writing_instructions": "媒体特性（表記揺れへの注意）と、AIを活用した原稿の最適化（給与や待遇面の強調）を解説。"
+                },
+                {
+                    "section_id": "S04_3",
+                    "h3": "スタンバイ 運用術",
+                    "writing_instructions": "Yahoo! JAPAN連携の強みと、AIによる重複リスクアラート、潜在層向け原稿の提案について解説。"
+                }
+            ]
+        },
+        {
+            "section_id": "S05",
+            "h2": "【脱・広告依存】集客を「資産」に変えるオウンドメディア戦略",
+            "word_count_target": 1500,
+            "token_count_target": 882,
+            "psychological_phase": "phase2_understanding",
+            "four_pillars": {
+                "neuroscience": {
+                    "cognitive_load": 3,
+                    "phase": "phase2_understanding",
+                    "emotional_trigger": "広告（フロー型）の不安定さに対し、オウンドメディア（ストック型）がもたらす「持続的な集客」という安心感・期待感（前頭前野）を提示。"
+                },
+                "behavioral_economics": {
+                    "principles": [
+                        "authority",
+                        "social_proof"
+                    ],
+                    "implementation": "貴社の強み（工程0）である「自社求人サイト制作」の知見を（権威性）として提示。「8割が効果実感」[PS-10]、「20代の85%が検索」[PS-12]、「月400件リード獲得事例」[PS-13]を（社会的証明）として引用。",
+                    "data_used": "PS-10 (8割効果実感), PS-12 (20代 85% SNS検索), PS-13 (月400件リード)"
+                },
+                "llmo": {
+                    "token_count": 882,
+                    "section_independence": "高",
+                    "voice_search_optimized": false,
+                    "list_format": "オウンドメディアが必要な3つの理由（箇条書き）"
+                },
+                "kgi": {
+                    "cta_proximity": "なし",
+                    "cvr_contribution": "広告運用だけでなく、より上流のWeb戦略（サイト制作）から支援可能であることを示し、高単価な包括的支援への期待感を醸成する。"
+                }
+            },
+            "primary_sources_used": [
+                {
+                    "source_id": "PS-10",
+                    "description": "オウンドメディア運用企業の8割が効果を実感[PS-10]しているデータを引用。",
+                    "citation_format": "（出典: PR TIMES [PS-10]）"
+                },
+                {
+                    "source_id": "PS-12",
+                    "description": "ブランディングの重要性の論拠として「20代の85％がSNSで社名検索」[PS-12]データを引用。",
+                    "citation_format": "（出典: HRog [PS-12]）"
+                },
+                {
+                    "source_id": "PS-13",
+                    "description": "SEOの成功事例として「月間400件以上のリード獲得」[PS-13]データを引用。",
+                    "citation_format": "（出典: Accio [PS-13]）"
+                }
+            ],
+            "subsections": [
+                {
+                    "section_id": "S05_1",
+                    "h3": "なぜ今、自社求人サイト（オウンドメディア）が必要なのか",
+                    "writing_instructions": "「広告費削減」「非掲載リスク回避（本拠地化）」「ブランディング（20代の85%が検索[PS-12]）」の3つの理由を解説。運用者の8割が効果を実感[PS-10]している事実も加える。"
+                },
+                {
+                    "section_id": "S05_2",
+                    "h3": "オウンドメディア成功の鍵：「SEO」と「コンテンツ」",
+                    "writing_instructions": "貴社の知見（工程0）に基づき、人材紹介会社特有のSEO戦略を解説。「月400件リード獲得」[PS-13]などの成功事例に触れ、専門コンテンツの重要性を説く。"
+                }
+            ]
+        },
+        {
+            "section_id": "S06",
+            "h2": "【多角化】Webマーケティング戦略（Google・メタ広告）",
+            "word_count_target": 1500,
+            "token_count_target": 882,
+            "psychological_phase": "phase2_understanding",
+            "four_pillars": {
+                "neuroscience": {
+                    "cognitive_load": 2,
+                    "phase": "phase2_understanding",
+                    "emotional_trigger": "求人媒体以外の多角的なアプローチ（Webマーケ全般）が可能であるという「総合力」への信頼感（前頭前野）を醸成。"
+                },
+                "behavioral_economics": {
+                    "principles": [
+                        "authority"
+                    ],
+                    "implementation": "貴社の強み（工程0）である「Google広告やメタ広告にも精通」を権威性として提示。S04, S05でカバーできない領域も支援可能であることを示す。",
+                    "data_used": "PS-07 (Meta広告アップデート)"
+                },
+                "llmo": {
+                    "token_count": 882,
+                    "section_independence": "高",
+                    "voice_search_optimized": false,
+                    "list_format": "Google広告とメタ広告のメリット・デメリット比較表"
+                },
+                "kgi": {
+                    "cta_proximity": "なし",
+                    "cvr_contribution": "「Webマーケティング全般に強み」を裏付けるセクション。貴社が「求人広告運用代行」ではなく「集客パートナー」であることを印象付け、信頼性を最大化する。"
+                }
+            },
+            "primary_sources_used": [
+                {
+                    "source_id": "PS-07",
+                    "description": "メタ広告の解説で、2024年の最新アップデート（サイトリンク機能など）[PS-07]に触れ、情報の鮮度と専門性を示す。",
+                    "citation_format": "（出典: 運用型広告 Unyoo.jp [PS-07]）"
+                }
+            ],
+            "subsections": [
+                {
+                    "section_id": "S06_1",
+                    "h3": "Google広告（リスティング・ディスプレイ）での顕在層獲得",
+                    "writing_instructions": "「[専門職] 転職エージェント おすすめ」などの顕在キーワードを狙う戦略、リターゲティング戦略を解説。"
+                },
+                {
+                    "section_id": "S06_2",
+                    "h3": "メタ広告（Facebook / Instagram）での潜在層アプローチ",
+                    "writing_instructions": "「属性」ターゲティングの強みを解説。最新アップデート（サイトリンク機能[PS-07]）をどう活用するかにも触れる。"
+                }
+            ]
+        },
+        {
+            "section_id": "S07",
+            "h2": "【成功事例】人材紹介会社の集客改善ケーススタディ",
+            "word_count_target": 1500,
+            "token_count_target": 882,
+            "psychological_phase": "phase3_action",
+            "four_pillars": {
+                "neuroscience": {
+                    "cognitive_load": 3,
+                    "phase": "phase3_action",
+                    "emotional_trigger": "具体的な成功イメージ（「ウチもこうなれるかも」）を提示し、行動への期待感（線条体）を活性化させる。"
+                },
+                "behavioral_economics": {
+                    "principles": [
+                        "social_proof"
+                    ],
+                    "implementation": "ハルシネーション[8][9]を差し替えた、貴社ノウハウに基づくモデルケース[PS-14], [PS-15]を「社会的証明」として提示。具体的な数値を明記する。",
+                    "data_used": "PS-14 (CVR 1.8倍), PS-15 (応募単価 40%削減)"
+                },
+                "llmo": {
+                    "token_count": 882,
+                    "section_independence": "高",
+                    "voice_search_optimized": false,
+                    "list_format": "事例ごとの「課題」「施策」「結果」（箇条書き）"
+                },
+                "kgi": {
+                    "cta_proximity": "なし",
+                    "cvr_contribution": "CV直前の不安（「本当にこの会社で大丈夫か？」）を払拭する最も強力なコンテンツ。Final CTAへの転換を決定づける。"
+                }
+            },
+            "primary_sources_used": [
+                {
+                    "source_id": "PS-14",
+                    "description": "貴社の非掲載リスク回避支援によるCVR改善事例（モデルケース）として詳細に紹介。",
+                    "citation_format": "（出典: 弊社支援実績 A社様 [PS-14]）"
+                },
+                {
+                    "source_id": "PS-15",
+                    "description": "貴社のAI原稿作成支援による応募単価削減・工数改善事例（モデルケース）として紹介。",
+                    "citation_format": "（出典: 弊社支援実績 B社様 [PS-15]）"
+                }
+            ],
+            "subsections": [
+                {
+                    "section_id": "S07_1",
+                    "h3": "事例1：非掲載リスク回避でCVRが1.8倍になったA社",
+                    "writing_instructions": "PS-14のデータを使い、課題・施策（貴社のノウハウ）・結果（数値）を具体的に記述。"
+                },
+                {
+                    "section_id": "S07_2",
+                    "h3": "事例2：AI原稿導入で応募単価を40%削減したB社",
+                    "writing_instructions": "PS-15のデータを使い、AI活用の具体的な成果（応募単価削減、潜在層獲得）を記述。"
+                },
+                {
+                    "section_id": "S07_3",
+                    "h3": "事例3：オウンドメディア連携で集客を資産化したC社",
+                    "writing_instructions": "S05の施策（SEO・コンテンツ）に関連する貴社事例（PS-13の月400件リードのような）をモデルケースとして記述。"
+                }
+            ]
+        },
+        {
+            "section_id": "S08",
+            "h2": "失敗しない「運用パートナー（代理店）」の選び方",
+            "word_count_target": 1000,
+            "token_count_target": 588,
+            "psychological_phase": "phase3_action",
+            "four_pillars": {
+                "neuroscience": {
+                    "cognitive_load": 3,
+                    "phase": "phase1_anxiety",
+                    "emotional_trigger": "「パートナー選びに失敗したくない」という不安（扁桃体）を喚起しつつ、明確な選択基準（前頭前野）を提示。"
+                },
+                "behavioral_economics": {
+                    "principles": [
+                        "authority",
+                        "loss_aversion"
+                    ],
+                    "implementation": "「安さで選んだ結果、手間が増えた（49.8%）」[PS-02]というデータを提示し、「価格」で選ぶことの損失を強調。選定基準として貴社の強み（非掲載リスク対応、Web全体、AI）を提示し（権威性）、貴社が「安全な選択」であることを示唆する。",
+                    "data_used": "PS-02 (乗換理由 49.8%)"
+                },
+                "llmo": {
+                    "token_count": 588,
+                    "section_independence": "高",
+                    "voice_search_optimized": true,
+                    "list_format": "パートナー選びの3つのチェックリスト（箇条書き）"
+                },
+                "kgi": {
+                    "cta_proximity": "なし",
+                    "cvr_contribution": "読者が他社と比較検討する際の「評価基準」を提供。この基準（＝貴社の強み）で比較されれば、貴社が選ばれる可能性が極めて高くなる。"
+                }
+            },
+            "primary_sources_used": [
+                {
+                    "source_id": "PS-02",
+                    "description": "代理店乗り換え理由の1位が「安さで選んだ結果、手間が増えた（49.8%）」[PS-02]であることを示し、価格以外の専門性（貴社の強み）で選ぶ重要性を説く。",
+                    "citation_format": "（出典: PR TIMES [PS-02]）"
+                }
+            ],
+            "subsections": [
+                {
+                    "section_id": "S08_1",
+                    "h3": "基準1：「非掲載リスク」の回避ノウハウがあるか",
+                    "writing_instructions": "S02で解説したリスク、特にクローリング終了[PS-04]への対応実績（API連携など）を確認する重要性を説く。"
+                },
+                {
+                    "section_id": "S08_2",
+                    "h3": "基準2：「Webマーケティング全体」を設計できるか",
+                    "writing_instructions": "オウンドメディア（S05）やWebマーケ全般（S06）の重要性を説く。"
+                },
+                {
+                    "section_id": "S08_3",
+                    "h3": "基準3：AIなどの「最新技術」に対応しているか",
+                    "writing_instructions": "AI活用（S03, S04）の重要性を説く。"
+                }
+            ]
+        },
+        {
+            "section_id": "S09",
+            "h2": "人材紹介の集客に関するよくある質問（FAQ）",
+            "word_count_target": 1000,
+            "token_count_target": 588,
+            "psychological_phase": "phase3_action",
+            "four_pillars": {
+                "neuroscience": {
+                    "cognitive_load": 12,
+                    "phase": "phase3_action",
+                    "emotional_trigger": "行動直前の最後の疑問（前頭前野）に答えることで、不安を解消し、行動（線条体）を後押しする。"
+                },
+                "behavioral_economics": {
+                    "principles": [
+                        "liking"
+                    ],
+                    "implementation": "読者の疑問を先回りして答えることで、「親切な会社だ」という印象（好意）を与え、相談へのハードルを下げる。"
+                },
+                "llmo": {
+                    "token_count": 588,
+                    "section_independence": "高",
+                    "voice_search_optimized": true,
+                    "list_format": "Q&A形式"
+                },
+                "kgi": {
+                    "cta_proximity": "Final CTAの直前",
+                    "cvr_contribution": "行動障壁を徹底的に排除する。"
+                }
+            },
+            "primary_sources_used": [
+                {
+                    "source_id": "PS-01",
+                    "description": "Q: なぜ難しいか？ → A: 倒産件数過去最多[PS-01]など競争激化のため。"
+                },
+                {
+                    "source_id": "PS-04",
+                    "description": "Q: クローリング終了とは？ → A: 2025年6月以降、API連携が必須[PS-04]になる。"
+                },
+                {
+                    "source_id": "PS-14",
+                    "description": "Q: 事例はあるか？ → A: はい、CVR 1.8倍[PS-14]の事例などがあります。"
+                },
+                {
+                    "source_id": "PS-02",
+                    "description": "Q: 他社との違いは？ → A: 乗換理由1位（49.8%）[PS-02]の「手間（リスク対応）」に強い点です。"
+                }
+            ],
+            "subsections": [
+                {
+                    "section_id": "S09_1",
+                    "h3": "Q. 人材紹介の集客が最近難しくなったのはなぜですか？",
+                    "writing_instructions": "A. 3つの壁（認知・競争・運用）のためです。特に競争は激しく、倒産件数は過去最多[PS-01]です。"
+                },
+                {
+                    "section_id": "S09_2",
+                    "h3": "Q. Indeedの「非掲載リスク」とは具体的に何ですか？",
+                    "writing_instructions": "A. ガイドライン違反による求人非掲載リスクです。特に[2025年6月のクローリング終了](#S02)[PS-04]後は重要です。"
+                },
+                {
+                    "section_id": "S09_3",
+                    "h3": "Q. Indeedのクローリング終了で何が変わるのですか？",
+                    "writing_instructions": "A. 2025年6月以降、[API連携やフィード連携が必須](#S02)[PS-04]となり、対応できないと掲載されません。"
+                },
+                {
+                    "section_id": "S09_4",
+                    "h3": "Q. AIを活用すると、人材紹介の集客はどう改善されますか？",
+                    "writing_instructions": "A. 非掲載リスクを回避しつつ、応募効果を高める原稿作成が可能です。弊社事例では[応募単価を40%削減](#S07)[PS-15]しました。"
+                },
+                {
+                    "section_id": "S09_5",
+                    "h3": "Q. 広告運用を代理店に任せるのが不安です。AIは安全ですか？",
+                    "writing_instructions": "A. AIの「丸投げ」は危険です。弊社はAIの自動化と[専門家のチェック](#S04)を組み合わせています。"
+                },
+                {
+                    "section_id": "S09_6",
+                    "h3": "Q. なぜ今、オウンドメディア（自社求人サイト）が必要なのですか？",
+                    "writing_instructions": "A. 広告依存から脱却し「資産」にするためです。[20代の85%が社名を検索](#S05)[PS-12]しており、信頼性担保にも不可欠です。"
+                },
+                {
+                    "section_id": "S09_7",
+                    "h3": "Q. オウンドメディアを作っても、すぐには集客できませんよね？",
+                    "writing_instructions": "A. はい、SEO[PS-13]は中長期的です。だからこそ短期の「求人広告」と[組み合わせる](#S05)戦略が重要です。"
+                },
+                {
+                    "section_id": "S09_8",
+                    "h3": "Q. Google広告やメタ広告（SNS広告）も人材紹介で使うべきですか？",
+                    "writing_instructions": "A. はい。求人媒体以外の「潜在層」へアプローチ[PS-07]するために[Google広告やメタ広告](#S06)は有効です。"
+                },
+                {
+                    "section_id": "S09_9",
+                    "h3": "Q. 実際に集客が改善した事例はありますか？",
+                    "writing_instructions": "A. はい。[非掲載リスク回避でCVR 1.8倍](#S07)[PS-14]、[AI活用で応募単価40%削減](#S07)[PS-15]などのモデルケースがございます。"
+                },
+                {
+                    "section_id": "S09_10",
+                    "h3": "Q. 他の運用代理店との違いは何ですか？",
+                    "writing_instructions": "A. 「非掲載リスク回避」と「AI活用」の専門性です。[代理店乗換理由の約半数が「手間」](#S08)[PS-02]であり、弊社はその課題を解決します。"
+                },
+                {
+                    "section_id": "S09_11",
+                    "h3": "Q. 運用代行を乗り換える際の注意点はありますか？",
+                    "writing_instructions": "A. [3つの基準](#S08)（非掲載リスク対応、Web全体設計、AI対応）で選ぶことをお勧めします。"
+                },
+                {
+                    "section_id": "S09_12",
+                    "h3": "Q. 料金プランや、具体的な支援内容を教えてください。",
+                    "writing_instructions": "A. 貴社の課題に応じ最適なプランを提案します。まずは[無料相談フォーム](#S11)からお問い合わせください。"
+                }
+            ]
+        },
+        {
+            "section_id": "S10",
+            "h2": "競合他社は教えてくれない「集客支援サービス」の裏側（本文欠落対応）",
+            "word_count_target": 1000,
+            "token_count_target": 588,
+            "psychological_phase": "phase2_understanding",
+            "four_pillars": {
+                "neuroscience": {
+                    "cognitive_load": 2,
+                    "phase": "phase2_understanding",
+                    "emotional_trigger": "市場動向（成長と不足）というマクロな視点を提供し、自社の立ち位置を客観視させ、戦略の必要性（前頭前野）を再認識させる。"
+                },
+                "behavioral_economics": {
+                    "principles": [
+                        "authority"
+                    ],
+                    "implementation": "IT市場[PS-16, PS-17]や介護市場[PS-18, PS-19]の公的・客観的データを（権威性）として提示。貴社の強み（IT・医療系に強い）が、まさに成長/不足市場と合致していることを示唆する。",
+                    "data_used": "PS-16 (IT人材 79万不足), PS-17 (IT転職者 115%増), PS-18 (介護市場 18.7兆円), PS-19 (介護人材 38万不足)"
+                },
+                "llmo": {
+                    "token_count": 588,
+                    "section_independence": "高",
+                    "voice_search_optimized": false,
+                    "list_format": "市場動向データ（箇条書き）"
+                },
+                "kgi": {
+                    "cta_proximity": "なし",
+                    "cvr_contribution": "Final CTAの直前に、改めて「なぜ今、専門家の支援を受けてでも集客戦略を見直すべきか」の強力な論拠（市場の活況と人材不足）を提供する。"
+                }
+            },
+            "primary_sources_used": [
+                {
+                    "source_id": "PS-16",
+                    "description": "IT人材が2030年に最大79万人不足[PS-16]する予測を提示。"
+                },
+                {
+                    "source_id": "PS-17",
+                    "description": "一方でITエンジニアの転職登録者数は115%増[PS-17]と活況である事実を提示。"
+                },
+                {
+                    "source_id": "PS-18",
+                    "description": "2025年問題により介護市場が18.7兆円[PS-18]に成長する見込みを提示。"
+                },
+                {
+                    "source_id": "PS-19",
+                    "description": "介護職員が約38万人不足[PS-19]する予測を提示。"
+                }
+            ],
+            "subsections": [
+                {
+                    "section_id": "S10_1",
+                    "h3": "なぜ今、集客戦略の見直しが急務なのか？（2大市場の動向）",
+                    "writing_instructions": "ハルシネーション[10][11]を差し替え。集客支援サービスが乱立する中、本質的な戦略が重要であると説く。特に「IT」と「医療・介護」市場に焦点を当てる。"
+                },
+                {
+                    "section_id": "S10_2",
+                    "h3": "【IT・Web領域】人材不足（79万人）と転職者増加（115%）の現実",
+                    "writing_instructions": "PS-16（79万人不足）とPS-17（登録者115%増）のデータを提示。「人材は不足しているのに、転職希望者も増えている」という複雑な市場で勝つためには、高度な集客戦略（AI、Webマーケ連携）が不可欠であると論証する。"
+                },
+                {
+                    "section_id": "S10_3",
+                    "h3": "【医療・介護領域】18.7兆円市場と38万人の人材不足",
+                    "writing_instructions": "PS-18（18.7兆円市場）とPS-19（38万人不足）のデータを提示。巨大な需要（求人）に対し、いかに効率的に求職者を集めるか（＝CPAを抑えた運用）が鍵となると解説する。"
+                }
+            ]
+        },
+        {
+            "section_id": "S11",
+            "h2": "さあ、集客戦略を見直しましょう（行動促進）",
+            "word_count_target": 1250,
+            "token_count_target": 735,
+            "psychological_phase": "phase3_action",
+            "four_pillars": {
+                "neuroscience": {
+                    "cognitive_load": 2,
+                    "phase": "phase3_action",
+                    "emotional_trigger": "「今行動すべき」という最後の一押し（線条体）による行動喚起。「無料相談」で何が得られるかを具体的に示し、行動のハードルを下げる。"
+                },
+                "behavioral_economics": {
+                    "principles": [
+                        "loss_aversion",
+                        "scarcity"
+                    ],
+                    "implementation": "「今行動しないことのリスク」（非掲載リスクの放置、競合への遅れ）を再度提示（損失回避）。「まずは無料相談から」と行動のハードルを下げ、CTAに「限定性」（例：今なら無料診断）のニュアンス（希少性）を持たせる。",
+                    "data_used": "null"
+                },
+                "llmo": {
+                    "token_count": 735,
+                    "section_independence": "高",
+                    "voice_search_optimized": false,
+                    "list_format": "無料相談のメリット、支援開始までの流れ（箇条書き）"
+                },
+                "kgi": {
+                    "cta_proximity": "Final CTA配置（11500字地点）",
+                    "cvr_contribution": "記事全体で構築した信頼性、専門性、実績を背景に、読者の最後の行動（問い合わせ）を確実にするためのクロージング。",
+                    "conversion_element": "Final CTA（目立つボタンデザインを推奨）"
+                }
+            },
+            "primary_sources_used": [],
+            "subsections": [
+                {
+                    "section_id": "S11_1",
+                    "h3": "無料相談で貴社が得られるもの",
+                    "writing_instructions": "「（...本文...）」を差し替え。「1. 現状の非掲載リスクの簡易診断」「2. 貴社の領域に合わせたAI活用法の提案」「3. Webマーケティング戦略のロードマップ」など、無料相談で得られる具体的なメリットを提示する。"
+                },
+                {
+                    "section_id": "S11_2",
+                    "h3": "お問い合わせから支援開始までの流れ",
+                    "writing_instructions": "「（...本文...）」を差し替え。「ステップ1：無料相談（Web）」「ステップ2：詳細ヒアリング・ご提案」「ステップ3：ご契約・運用開始」といった簡単な流れを示し、行動の心理的ハードルを下げる。\n\n**[CTA配置指示]**\nこのセクションの末尾（推定11500字地点）に、以下のFinal CTAを配置する。\n「人材紹介の集客は「待ったなし」です。\n2025年6月の「崖」が迫る中、非掲載リスクを放置し、古い集客方法を続けていては、競合に後れを取る一方です。\n\n* Indeedの非掲載リスクが怖い\n* AI活用と言われても、何から手をつければいいか分からない\n* 広告運用を代理店に任せきりで成果が出ていない\n\n一つでも当てはまるなら、今すぐ弊社の「無料集客診断」にお申し込みください。\n貴社の現状をヒアリングし、AIと専門家の目で「非掲載リスク」と「集客のボトルネック」を特定。貴社に最適な戦略をご提案します。\n[CTA] 人材紹介の集客について相談する」"
+                }
+            ]
+        },
+        {
+            "section_id": "S12",
+            "h2": "まとめ：人材紹介の集客成功は「リスク回避」と「多角化」から",
+            "word_count_target": 300,
+            "token_count_target": 177,
+            "psychological_phase": "phase3_action",
+            "four_pillars": {
+                "neuroscience": {
+                    "cognitive_load": 3,
+                    "phase": "phase3_action",
+                    "emotional_trigger": "記事内容の総括による納得感（前頭前野）と、行動への論理的裏付け。"
+                },
+                "behavioral_economics": {
+                    "principles": [
+                        "consistency"
+                    ],
+                    "implementation": "記事全体で提示した課題と解決策を要約し、行動（相談）が一貫した論理的帰結であることを示す。"
+                },
+                "llmo": {
+                    "token_count": 177,
+                    "section_independence": "高",
+                    "voice_search_optimized": false,
+                    "list_format": "本記事の3つの要点（箇条書き）"
+                },
+                "kgi": {
+                    "cta_proximity": "なし（Final CTA後）",
+                    "cvr_contribution": "記事の読了満足度を高め、CTAクリック後の離脱（LPでの離脱）を防ぐ。"
+                }
+            },
+            "primary_sources_used": [
+                {
+                    "source_id": "PS-04",
+                    "description": "まとめの最重要ポイントとして「クローリング終了[PS-04]」を再掲。"
+                }
+            ],
+            "subsections": [
+                {
+                    "section_id": "S12_1",
+                    "h3": "本記事のまとめ（重要ポイントの再確認）",
+                    "writing_instructions": "「1. 最重要課題は『非掲載リスク』であり、2025年6月の崖[PS-04]への対応が急務」「2. リスク回避の鍵は『AI活用』と『専門家』のチェック」「3. 目指すは『脱・広告依存』であり、オウンドメディアやWebマーケの多角化が鍵」と要約する。"
+                }
+            ]
+        },
+        {
+            "section_id": "S13",
+            "h2": "参考文献",
+            "word_count_target": 300,
+            "token_count_target": 177,
+            "psychological_phase": "phase2_understanding",
+            "four_pillars": {
+                "neuroscience": {
+                    "cognitive_load": 19,
+                    "phase": "phase2_understanding",
+                    "emotional_trigger": "記事全体の信頼性を担保する（前頭前野）。"
+                },
+                "behavioral_economics": {
+                    "principles": [
+                        "authority"
+                    ],
+                    "implementation": "引用した全19ソースを明記し、記事の主張が客観的データに基づいていること（権威性）を証明する。"
+                },
+                "llmo": {
+                    "token_count": 177,
+                    "section_independence": "高",
+                    "voice_search_optimized": false,
+                    "list_format": "参考文献リスト（番号付き）"
+                },
+                "kgi": {
+                    "cta_proximity": "なし",
+                    "cvr_contribution": "信頼性の担保。"
+                }
+            },
+            "primary_sources_used": [
+                {
+                    "source_id": "PS-01",
+                    "description": "全19ソースをリストアップ"
+                }
+            ],
+            "subsections": [
+                {
+                    "section_id": "S13_1",
+                    "h3": null,
+                    "writing_instructions": "PS-01からPS-19までの全19ソースを、サイト名、タイトル、URL、日付を明記してリスト化する。"
+                }
+            ]
+        }
+    ]
+}

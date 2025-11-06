@@ -1,0 +1,31 @@
+{
+    "fact_check_date": "2025-11-06",
+    "issues_found": [
+        {
+            "issue_id": "ISSUE-001",
+            "location": "S01 (導入部)",
+            "severity": "high",
+            "issue_type": "data_inaccuracy",
+            "description": "導入部に記載されているデータが、参照元(PS-01)と一致せず、一次情報ソース(工程5)に存在しないデータ(ハルシネーション)が使用されています。",
+            "current_content": "「主要な求人検索エンジンの利用企業数は過去3年で1.5倍に増加しました（出典: [S5-01の出典元]）。」",
+            "correction_required": "工程6のアウトライン指示に基づき、PS-01のデータ（「人材紹介会社の倒産件数が過去最多（2019年度比5.25倍）」「常用求人数9.9％増、新規求職申込件数34.7％増」）を使用した文章に差し替える必要があります。",
+            "source_verification": "工程5_一次情報収集結果.json (PS-01), 工程6_アウトライン強化版.json (S01)"
+        },
+        {
+            "issue_id": "ISSUE-002",
+            "location": "全体",
+            "severity": "low",
+            "issue_type": "formatting_error",
+            "description": "本文中のデータアンカーが「[S5-01の出典元]」や「[PS-04の出典元]」という形式になっています。最終納品記事としては、参考文献リストと連動する「[1]」「[2]」などの形式に統一する必要があります。",
+            "current_content": "（出典: [PS-XXの出典元]）",
+            "correction_required": "工程9（最終校正）にて、全てのデータアンカーを正規の引用形式（例: [1]）に修正し、記事末尾の参考文献リストとリンクさせます。",
+            "source_verification": "工程7B_本文ブラッシュアップ版.md"
+        }
+    ],
+    "total_issues": 2,
+    "accuracy_score": 0.9,
+    "recommendations": [
+        "ISSUE-001のデータ差し替えは、記事の信頼性と論理展開の根幹に関わるため、工程9で最優先で修正してください。",
+        "ISSUE-002の引用形式は、工程9の最終校正フェーズで一括変換します。"
+    ]
+}

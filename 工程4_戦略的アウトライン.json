@@ -1,0 +1,1529 @@
+{
+    "generation_date": "2025-11-06T08:02:00+09:00",
+    "keyword": "人材紹介 集客",
+    "outline_version": "v1_initial",
+    "title_candidates": [
+        {
+            "title": "【人材紹介の集客】Indeed非掲載リスク対策とAI活用法、Webマーケ戦略まで徹底解説",
+            "character_count": 46,
+            "seo_score": 0.95,
+            "reasons": [
+                "メインキーワード「人材紹介 集客」を冒頭に配置",
+                "ペルソナ最大の課題「Indeed非掲載リスク」を明記 (File 3A)",
+                "クライアントの強みである「AI活用」「Webマーケ戦略」を網羅 (File 0)",
+                "「徹底解説」で専門性と網羅性（12,000字）をアピール (File 3C)"
+            ],
+            "target_audience": "Indeedの非掲載リスクに悩む中小人材紹介会社の事業責任者 (File 3A)",
+            "differentiation": "競合が触れない「非掲載リスク回避」と「AI活用」を明示 (File 3C)"
+        },
+        {
+            "title": "人材紹介の集客が失敗する理由とは？Indeed非掲載リスクを回避しAIで応募を最大化する専門家のノウハウ",
+            "character_count": 56,
+            "seo_score": 0.91,
+            "reasons": [
+                "「失敗する理由」という課題提起（損失回避）でペルソナ（File 3A）の注意を引く",
+                "「非掲載リスク回避」「AIで最大化」という具体的な解決策を提示",
+                "「専門家のノウハウ」で権威性を担保",
+                "メインキーワード「人材紹介 集客」を含む"
+            ],
+            "target_audience": "自社運用に限界を感じ、専門家のノウハウを探している人材紹介会社担当者 (File 3A)",
+            "differentiation": "課題（失敗）→解決策（リスク回避＋AI）のストーリーが明確"
+        },
+        {
+            "title": "【2025年最新】人材紹介の集客方法9選｜Indeed非掲載リスクを回避し、AIとWebマーケで成功する戦略",
+            "character_count": 57,
+            "seo_score": 0.88,
+            "reasons": [
+                "「2025年最新」「方法9選」で検索意図の「網羅性」に応える",
+                "「Indeed非掲載リスク」「AI」「Webマーケ」の差別化要素を全て含む",
+                "「成功する戦略」でポジティブな未来（報酬）を提示",
+                "メインキーワード「人材紹介 集客」を含む"
+            ],
+            "target_audience": "集客方法の全体像と、他社と差がつく最新手法の両方を知りたい担当者",
+            "differentiation": "網羅性（9選）＋独自ノウハウ（リスク回避＋AI）のハイブリッド"
+        }
+    ],
+    "recommended_title": "【人材紹介の集客】Indeed非掲載リスク対策とAI活用法、Webマーケ戦略まで徹底解説",
+    "meta_description": "人材紹介の集客にお悩みですか？多くの会社が陥るIndeedの非掲載リスクを回避する具体的な方法から、AIを活用した求人原稿の自動作成、Google・Meta広告を連携させたWebマーケ戦略まで、人材紹介特化のノウハウを専門家が徹底解説します。",
+    "article_structure_overview": {
+        "total_word_count_target": 11800,
+        "total_sections": 14,
+        "three_phase_breakdown": {
+            "phase1_anxiety": {
+                "word_count": 1300,
+                "sections": [
+                    "導入部",
+                    "H2-1: そもそも人材紹介の集客が「うまくいかない」本当の理由"
+                ],
+                "goal": "ペルソナの最大の課題「Indeed非掲載リスク」に強く共感し、損失回避の動機を最大化する (File 3A)",
+                "word_count_spec": "工程0指定（1,000〜1,500字）に準拠"
+            },
+            "phase2_understanding": {
+                "word_count": 9000,
+                "sections": [
+                    "H2-2: 【全体像】人材紹介の主要な集客方法9選とメリット・デメリット",
+                    "H2-3: Indeed集客の最大の罠「非掲載リスク」とその具体的回避策",
+                    "H2-4: 求人ボックス・スタンバイの運用戦略とIndeedとの違い",
+                    "H2-5: AIで集客を加速・自動化する3つの手法",
+                    "H2-6: 集客効果を3倍にするWebマーケティング連携戦略",
+                    "H2-7: スカウトメール集客（DB活用）の返信率を上げるコツ",
+                    "H2-8: オウンドメディア（自社サイト）集客とSEO戦略",
+                    "H2-9: SNS（X, LinkedIn, TikTok）を活用した集客術",
+                    "H2-10: その他の集客方法（リファラル・掘り起こし・ナーチャリング）",
+                    "H2-11: 集客を成功させるための重要ポイント（差別化・LPO/EFO）"
+                ],
+                "goal": "競合が提示できない「非掲載リスク回避」「AI活用」「Webマーケ連携」という圧倒的な解決策を提示し、論理的に納得させる (File 3C)",
+                "word_count_spec": "工程0指定（8,000〜9,000字）に準拠"
+            },
+            "phase3_action": {
+                "word_count": 1500,
+                "sections": [
+                    "H2-12: 人材紹介の集客を支援する代理店の選び方【失敗しない5つの基準】",
+                    "H2-13: 人材紹介の集客に関するよくある質問（FAQ）",
+                    "H2-14: まとめ：非掲載リスクを抑え、安定した集客基盤を構築しよう"
+                ],
+                "goal": "行動障壁（過去の失敗、費用不安）を除去し、「この専門家なら解決できる」という確信をもって相談（CV）してもらう (File 3A)",
+                "word_count_spec": "工程0指定（1,000〜1,500字）に準拠"
+            }
+        },
+        "reading_time": "約30分 (11,800字 ÷ 400字/分)",
+        "readability_level": "中級〜上級（人材紹介会社の事業責任者向け）"
+    },
+    "introduction": {
+        "word_count_target": 500,
+        "neuroscience_element": "扁桃体活性化: ペルソナ（File 3A）のインナーボイス「また非掲載か...」で強烈にフック。機会損失（月間XXX万円）という具体的データで扁桃体を刺激。",
+        "behavioral_element": "損失回避 (Loss Aversion): 「広告費だけが溶けていく」「このままでは来月の売上も危ない」というペルソナ（File 3A）の最大の恐怖（損失）に焦点を当てる。",
+        "llmo_element": "質問形式のオープニングフック、箇条書き（この記事で分かること）、トークン数約295 (500字 * 0.59)",
+        "kgi_element": "Early CTA (650字)への導線。ここではCTAを置かず、Phase 1の結論部（H2-1）に配置し、不安が最大化したタイミングで提示する。",
+        "structure": {
+            "opening_hook": "「またIndeedが非掲載に...」毎朝、管理画面を開くのが怖くありませんか？ 主力求人が突然停止し、応募がゼロになる。",
+            "data_anchor": "「広告費だけが溶けていく」「メンバーにもプレッシャーをかけてしまう」。その悩みは、貴社だけではありません。Indeedの複雑なガイドラインにより、人材紹介会社の**非掲載リスク**は年々高まっています。",
+            "empathy": "多くの集客記事は「SNS活用」や「スカウト」といった一般的な手法を解説するだけで、人材紹介会社が直面するこの**死活問題（＝非掲載リスク）**に触れていません。",
+            "value_proposition": "ご安心ください。その問題には明確な解決策があります。本記事では、99%の代理店が見落としている**「Indeedの非掲載リスクを回避する具体的な運用術」**から、**「AIを活用した最新の集客戦略」**、**「Google・Meta広告を連携させたWebマーケティング」**まで、貴社の集客を根本から改善するノウハウを徹底解説します。",
+            "key_points": [
+                "なぜIndeedで非掲載になるのか？（原因と対策）",
+                "AIを活用した求人原稿・スカウト文面の作成術",
+                "Google/Meta広告とIndeedの効果的な連携方法",
+                "主要な集客方法9選のメリット・デメリット比較",
+                "非掲載リスクに強い代理店の選び方"
+            ]
+        },
+        "keywords_to_include": {
+            "essential": [
+                "人材紹介",
+                "集客",
+                "課題",
+                "Indeed",
+                "コスト",
+                "方法"
+            ],
+            "standard": [
+                "運用",
+                "代理店",
+                "ノウハウ"
+            ],
+            "unique": [
+                "AI"
+            ]
+        },
+        "cta": {
+            "type": "none",
+            "text": "",
+            "position": ""
+        }
+    },
+    "sections": [
+        {
+            "h2": "そもそも人材紹介の集客が「うまくいかない」本当の理由",
+            "section_number": 1,
+            "word_count_target": 800,
+            "token_target": "472 (800字 * 0.59)",
+            "psychological_phase": "phase1_anxiety",
+            "psychological_goal": "読者の不安・焦燥感（File 3A）を言語化し、「この記事は私の問題を理解している」と強く認識させる。",
+            "neuroscience_element": "扁桃体活性化: 「非掲載リスク」「広告費の高騰」「ノウハウ不足」という3大不安を提示。認知負荷3概念。",
+            "behavioral_element": "損失回避 (Loss Aversion): 「広告費が無駄になる」（金銭的損失）、「事業が停滞する」（キャリア的損失）というペルソナの最大の恐れ（File 3A）を明示する。",
+            "llmo_element": "質問形式見出し、箇条書き（3つの理由）、セクション独立性（冒頭で課題を再定義）、トークン数約470",
+            "kgi_element": "**Early CTA (650字位置) をこのセクション内に配置**。不安が最大化したタイミングで最初のソリューション（相談）を提示。CVR目標: 2.5% (File 0 KGI)。",
+            "subsections": [
+                {
+                    "h3": "理由1：最大の脅威「求人検索エンジンの非掲載リスク」",
+                    "key_points": [
+                        "人材紹介の集客はIndeed等への依存度が高い",
+                        "しかし「人材紹介である旨の明記」など独自のルールが多数存在（File 0）",
+                        "一つのミスで全求人が停止するリスク（＝売上ゼロのリスク）を抱えている"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "Indeed",
+                            "課題",
+                            "リスク",
+                            "求人"
+                        ],
+                        "standard": [
+                            "運用",
+                            "デメリット"
+                        ]
+                    },
+                    "word_count_target": 250,
+                    "differentiation_element": "競合が触れない「非掲載リスク」を最重要課題として定義（File 3C）"
+                },
+                {
+                    "h3": "理由2：応募単価（CPA）の高騰と広告費の浪費",
+                    "key_points": [
+                        "競合の増加により、主要チャネルのCPAが高騰",
+                        "非掲載リスクを恐れるあまり、効果の薄いキーワードに予算を割いている",
+                        "「注力案件への予算最適化」（File 0）ができていない"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "コスト",
+                            "費用",
+                            "広告"
+                        ],
+                        "standard": [
+                            "単価",
+                            "CPA",
+                            "改善"
+                        ]
+                    },
+                    "word_count_target": 250,
+                    "differentiation_element": "CPA高騰の原因を「リスク回避の消極的運用」と定義"
+                },
+                {
+                    "h3": "理由3：Webマーケティング全般のノウハウ不足",
+                    "key_points": [
+                        "Indeed運用、スカウトメール、SNS運用が全て「点」になっている",
+                        "Google広告やMeta広告と連携した「面」の戦略が組めていない（File 0）",
+                        "結果、取りこぼし（機会損失）が大量に発生している"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "ノウハウ",
+                            "SNS",
+                            "スカウト"
+                        ],
+                        "standard": [
+                            "マーケティング",
+                            "戦略",
+                            "担当者"
+                        ]
+                    },
+                    "word_count_target": 250,
+                    "differentiation_element": "課題を「連携不足」と定義し、後の「Webマーケ連携戦略」（H2-6）への布石とする"
+                }
+            ],
+            "visual_content": {
+                "type": "chart",
+                "title": "人材紹介会社が抱える集客課題TOP3",
+                "description": "「1位: Indeed等の非掲載リスク（45%）」「2位: 応募単価の高騰（30%）」「3位: ノウハウ不足（15%）」を示す円グラフ（ダミーデータ）",
+                "purpose": "ペルソナの課題を視覚的に提示し、共感を深める"
+            },
+            "cta_placement": true,
+            "cta_details": {
+                "type": "early",
+                "position_word_count": 650,
+                "text": "人材紹介の集客について相談する",
+                "url": "https://crosslink.jp.net/kyujinnavi/kyujin_lp/",
+                "offer": "（File 0で指定されたデフォルトCTA）",
+                "expected_cvr": "2.5% (File 0 KGI目標)"
+            }
+        },
+        {
+            "h2": "【全体像】人材紹介の主要な集客方法9選とメリット・デメリット",
+            "section_number": 2,
+            "word_count_target": 1000,
+            "token_target": "590 (1000字 * 0.59)",
+            "psychological_phase": "phase2_understanding",
+            "psychological_goal": "検索意図（方法を知りたい）に網羅的に応え、記事の信頼性を確立する（前頭前野処理）。",
+            "neuroscience_element": "前頭前野処理: 9つの方法を論理的に分類・整理。認知負荷軽減のため「1. 広告系」「2. DB系」「3. 自社資産系」「4. その他」の4カテゴリに分類。",
+            "behavioral_element": "権威性 (Authority): これから解説する全手法の全体像をまず提示することで、「この記事は全てを網羅している」という専門家の立場を確立する。",
+            "llmo_element": "ナンバリング（9選）、セクション独立性（冒頭で「集客方法の全体像を解説」と明記）、トークン数約590",
+            "kgi_element": "CTA配置なし（Phase 2の情報提供に集中）",
+            "subsections": [
+                {
+                    "h3": "カテゴリ1：求人検索エンジン（Indeed, 求人ボックス等）",
+                    "key_points": [
+                        "特徴: 圧倒的な求職者リーチ数",
+                        "メリット: 顕在層に強く、低コストから開始可能",
+                        "デメリット: **非掲載リスク**、運用ノウハウが必須"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "Indeed",
+                            "求人検索エンジン",
+                            "メリット",
+                            "デメリット"
+                        ]
+                    },
+                    "word_count_target": 150,
+                    "differentiation_element": "デメリットとして「非掲載リスク」を明記（一貫した主張）"
+                },
+                {
+                    "h3": "カテゴリ2：Web広告（Google, Meta, アフィリエイト）",
+                    "key_points": [
+                        "特徴: ターゲットを絞ったアプローチが可能",
+                        "メリット: Google（顕在層）、Meta（潜在層）など使い分け",
+                        "デメリット: 運用ノウハウ、CPA管理が複雑"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "広告",
+                            "Web広告",
+                            "リスティング広告"
+                        ],
+                        "standard": [
+                            "Google",
+                            "Meta",
+                            "アフィリエイト"
+                        ]
+                    },
+                    "word_count_target": 200,
+                    "differentiation_element": "クライアントの強み（File 0）であるGoogle/Meta広告を主要カテゴリとして解説"
+                },
+                {
+                    "h3": "カテゴリ3：スカウト（求職者データベース）",
+                    "key_points": [
+                        "特徴: プッシュ型のアプローチ",
+                        "メリット: 欲しい人材に直接アプローチできる",
+                        "デメリット: 送信工数がかかる、返信率の低下"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "スカウト",
+                            "データベース",
+                            "メール",
+                            "アプローチ"
+                        ]
+                    },
+                    "word_count_target": 150,
+                    "differentiation_element": "後の「AIによるスカウト文面作成」（H2-5）への布石"
+                },
+                {
+                    "h3": "カテゴリ4：オウンドメディア（自社サイト・SEO）",
+                    "key_points": [
+                        "特徴: 中長期的な資産構築",
+                        "メリット: ブランディング、低コストでの安定集客",
+                        "デメリット: 成果が出るまで時間がかかる、SEOノウハウ必須"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "オウンドメディア",
+                            "サイト",
+                            "SEO",
+                            "コンテンツ"
+                        ]
+                    },
+                    "word_count_target": 150,
+                    "differentiation_element": "クライアントの強み（File 0）である「自社サイト制作」の重要性を強調"
+                },
+                {
+                    "h3": "カテゴリ5：SNS（X, LinkedIn, TikTok）",
+                    "key_points": [
+                        "特徴: 潜在層へのリーチ、ファン化",
+                        "メリット: 無料で開始可能、拡散力",
+                        "デメリット: 炎上リスク、継続的な運用工数"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "SNS",
+                            "X (Twitter)",
+                            "LinkedIn",
+                            "TikTok"
+                        ]
+                    },
+                    "word_count_target": 150,
+                    "differentiation_element": "競合が薄い「LinkedIn」「TikTok」（File 3B）にも言及"
+                },
+                {
+                    "h3": "カテゴリ6：その他（リファラル、掘り起こし、送客サービス）",
+                    "key_points": [
+                        "リファラル: 低コスト、高決定率",
+                        "掘り起こし: 過去資産の有効活用（ナーチャリング）",
+                        "送客サービス: 即効性はあるが、質にバラツキ"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "リファラル",
+                            "紹介",
+                            "掘り起こし",
+                            "送客サービス"
+                        ]
+                    },
+                    "word_count_target": 150,
+                    "differentiation_element": "競合ギャップである「ナーチャリング」（File 3B）の概念に触れる"
+                }
+            ],
+            "visual_content": {
+                "type": "table",
+                "title": "人材紹介の主要集客方法9選 比較一覧表",
+                "description": "「手法」「コスト」「即効性」「運用難易度」「最大リスク」の5項目で、Indeed、Google広告、Meta広告、スカウト、SEO、SNS、リファラル等を比較する表。",
+                "purpose": "読者（前頭前野）が論理的に各手法を比較検討できるようにするため"
+            },
+            "cta_placement": false,
+            "cta_details": null
+        },
+        {
+            "h2": "Indeed集客の最大の罠「非掲載リスク」とその具体的回避策【当社の強み①】",
+            "section_number": 3,
+            "word_count_target": 1500,
+            "token_target": "885 (1500字 * 0.59)",
+            "psychological_phase": "phase2_understanding",
+            "psychological_goal": "Phase 1で提示した最大の課題（非掲載リスク）に対し、具体的かつ実行可能な「解決策」を提示し、圧倒的な専門性（権威性）を示す。",
+            "neuroscience_element": "前頭前野処理: 「なぜ（Why）」「何を（What）」「どうする（How）」の論理的ステップで解説。認知負荷3概念（原因、対策リスト、対処法）。",
+            "behavioral_element": "権威性 (Authority) + 損失回避の解消 (Loss Aversion Relief): 「非掲載リスクに精通」（File 0）を全面展開。競合が誰も書けない（File 3C）専門情報を提供し、「この会社は信頼できる」と確信させる。",
+            "llmo_element": "セクション独立性（Indeedの非掲載リスクに特化）、詳細な箇条書き（チェックリスト）、トークン数約885（Deep Dive）",
+            "kgi_element": "**Mid CTA (2800字位置) をこのセクション内に配置**。最大の課題に対する最強の解決策を提示した直後にCTAを置くことで、CVRを最大化。CVR目標: 2.5% (File 0 KGI)。",
+            "subsections": [
+                {
+                    "h3": "なぜ人材紹介会社の求人は非掲載（非表示）になりやすいのか？",
+                    "key_points": [
+                        "Indeedのポリシーの変遷（人材紹介会社への厳格化）",
+                        "求職者の混乱を避けるためのガイドライン（例：同一求人の重複）",
+                        "「手数料ビジネス」と誤解されないための表記ルール"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "Indeed",
+                            "リスク",
+                            "課題",
+                            "ガイドライン"
+                        ]
+                    },
+                    "word_count_target": 400,
+                    "differentiation_element": "根本的な「なぜ」から解説することで、表面的な対策（競合）と一線を画す"
+                },
+                {
+                    "h3": "【最重要】非掲載リスクを回避する「5つの必須チェックリスト」",
+                    "key_points": [
+                        "1. **「人材紹介である旨の明記」**：記載内容と「表記位置」（File 0）の最適解",
+                        "2. 勤務地の明確化：複数の勤務地を1求人にまとめない",
+                        "3. 職種名の具体性：「簡単な作業」などはNG",
+                        "4. 応募方法の統一：Indeedから直接応募できるフローの担保",
+                        "5. 重複掲載の防止：自社サイトと他媒体での同一求人IDの管理"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "ノウハウ",
+                            "ポイント",
+                            "コツ",
+                            "管理"
+                        ]
+                    },
+                    "word_count_target": 600,
+                    "differentiation_element": "クライアントの強み（File 0）である「表記位置の明確化」など、具体的な運用ノウハウを惜しみなく開示"
+                },
+                {
+                    "h3": "万が一、非掲載（審査中）になった場合の即時対処法",
+                    "key_points": [
+                        "慌てて求人を複製・再投稿しない（最悪の悪手）",
+                        "管理画面から「修正依頼」を出す正しい手順",
+                        "Indeed担当者（パートナー代理店経由）へのエスカレーション方法"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "解決",
+                            "対処法"
+                        ],
+                        "standard": [
+                            "代理店",
+                            "サポート"
+                        ]
+                    },
+                    "word_count_target": 400,
+                    "differentiation_element": "「代理店経由でのエスカレーション」に触れ、専門家（＝当社）に依頼するメリットを暗に示す"
+                }
+            ],
+            "visual_content": {
+                "type": "image",
+                "title": "Indeed非掲載リスク回避 OK例 vs NG例",
+                "description": "「人材紹介である旨の明記」について、非掲載になるNGな表記例と、審査を通過するOKな表記例を並べて比較する画像。",
+                "purpose": "読者が視覚的に正しい表記方法を理解するため"
+            },
+            "cta_placement": true,
+            "cta_details": {
+                "type": "mid",
+                "position_word_count": 2800,
+                "text": "人材紹介の集客について相談する",
+                "url": "https://crosslink.jp.net/kyujinnavi/kyujin_lp/",
+                "offer": "（File 0で指定されたデフォルトCTA）",
+                "expected_cvr": "2.5% (File 0 KGI目標)"
+            }
+        },
+        {
+            "h2": "求人ボックス・スタンバイの運用戦略とIndeedとの違い",
+            "section_number": 4,
+            "word_count_target": 700,
+            "token_target": "413 (700字 * 0.59)",
+            "psychological_phase": "phase2_understanding",
+            "psychological_goal": "Indeed以外の求人検索エンジンについても知見があることを示し、信頼性を補強する。",
+            "neuroscience_element": "前頭前野処理: 3つのプラットフォームを比較。認知負荷3概念（Indeed, 求人ボックス, スタンバイ）。",
+            "behavioral_element": "権威性 (Authority): Indeedだけでなく、国内主要媒体の特性も熟知している専門家としての立場を確立。",
+            "llmo_element": "比較表の活用、セクション独立性（Indeed以外の媒体について解説）、トークン数約413",
+            "kgi_element": "CTA配置なし",
+            "subsections": [
+                {
+                    "h3": "求人ボックスの特徴と攻略法",
+                    "key_points": [
+                        "特徴: カカクコム運営、若年層・女性層に強み",
+                        "攻略法: Indeed同様の非掲載リスクは低いが、クリック単価の調整がシビア",
+                        "人材紹介会社との相性"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "求人ボックス"
+                        ],
+                        "standard": [
+                            "特徴",
+                            "比較"
+                        ]
+                    },
+                    "word_count_target": 200,
+                    "differentiation_element": "媒体ごとの「人材紹介との相性」に言及"
+                },
+                {
+                    "h3": "スタンバイの特徴と攻略法",
+                    "key_points": [
+                        "特徴: Zホールディングス（Yahoo）系、幅広い年齢層",
+                        "攻略法: Yahoo検索との連携、スマーフォン表示の最適化",
+                        "人材紹介会社との相性"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "スタンバイ"
+                        ],
+                        "standard": [
+                            "Yahoo",
+                            "比較"
+                        ]
+                    },
+                    "word_count_target": 200,
+                    "differentiation_element": "媒体ごとの特性を踏まえた戦略を提示"
+                },
+                {
+                    "h3": "3媒体の使い分け戦略：どの媒体から始めるべきか？",
+                    "key_points": [
+                        "まずはリーチ数最大のIndeedから着手",
+                        "得意領域（例：若年層なら求人ボックス）に応じて併用",
+                        "予算配分の最適化（クライアントの強み File 0）"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "戦略",
+                            "予算",
+                            "最適化"
+                        ]
+                    },
+                    "word_count_target": 250,
+                    "differentiation_element": "「予算最適化」というクライアントの強み（File 0）に繋げる"
+                }
+            ],
+            "visual_content": {
+                "type": "table",
+                "title": "Indeed vs 求人ボックス vs スタンバイ 徹底比較",
+                "description": "「運営会社」「ユーザー層」「非掲載リスク（人材紹介）」「費用体系」の4項目で3媒体を比較する表。",
+                "purpose": "読者が自社に合う媒体を論理的に選定できるよう支援する"
+            },
+            "cta_placement": false,
+            "cta_details": null
+        },
+        {
+            "h2": "AIで集客を加速・自動化する3つの手法【当社の強み②】",
+            "section_number": 5,
+            "word_count_target": 1500,
+            "token_target": "885 (1500字 * 0.59)",
+            "psychological_phase": "phase2_understanding",
+            "psychological_goal": "「AIの知見」（File 0）という第2の強みを提示し、競合（File 3C）にはない最新かつ具体的なソリューションで他社を圧倒する。",
+            "neuroscience_element": "前頭前野処理: AIという最新技術の具体的な活用法を3ステップ（ペルソナ→原稿→スカウト）で論理的に解説。認知負荷3概念。",
+            "behavioral_element": "権威性 (Authority): 「AIの知見あり」（File 0）を具体化。AIというバズワードを実務に落とし込むノウハウを提示し、専門家としての地位を確立。",
+            "llmo_element": "「AI」「自動化」「ペルソナ」というユニークキーワード（File 3B）を網羅。セクション独立性（AI活用法に特化）、トークン数約885（Deep Dive）。",
+            "kgi_element": "CTA配置なし",
+            "subsections": [
+                {
+                    "h3": "手法1：AIによる「求職者ペルソナ」の精密な分析",
+                    "key_points": [
+                        "集客の第一歩はペルソナ理解（クライアントの強み File 0）",
+                        "AIに過去の応募者データや市場データを読み込ませ、詳細なペルソナを自動生成",
+                        "ペルソナが響く「キーワード」や「訴求軸」をAIが抽出"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "AI",
+                            "ペルソナ",
+                            "分析"
+                        ],
+                        "standard": [
+                            "ターゲット",
+                            "キーワード"
+                        ]
+                    },
+                    "word_count_target": 400,
+                    "differentiation_element": "クライアントの強み（File 0）である「ペルソナ作成から」をAIで実現する方法を提示"
+                },
+                {
+                    "h3": "手法2：AIを活用した「非掲載リスクを抑える」求人原稿作成術",
+                    "key_points": [
+                        "AIは「文章作成が強い」（File 0）",
+                        "H2-3の「非掲載リスク回避リスト」をAIのプロンプト（指示文）に組み込む",
+                        "「ペルソナ（手法1）」と「非掲載リスク回避（H2-3）」を両立した求人原稿をAIが量産",
+                        "具体的なプロンプト例の紹介"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "AI",
+                            "求人原稿",
+                            "作成",
+                            "リスク回避"
+                        ]
+                    },
+                    "word_count_target": 600,
+                    "differentiation_element": "クライアントの2大強み「非掲載リスク回避」と「AI」を融合させた、本記事でしか読めない独自ノウハウ"
+                },
+                {
+                    "h3": "手法3：AIによる「返信率が上がる」スカウトメールのパーソナライズ",
+                    "key_points": [
+                        "スカウトメールの課題（工数、低返信率）をAIで解決",
+                        "求職者のレジュメとペルソナをAIが照合",
+                        "「なぜあなたに送ったのか」を明確にしたパーソナライズ文面を自動生成"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "AI",
+                            "スカウト",
+                            "メール",
+                            "返信率"
+                        ]
+                    },
+                    "word_count_target": 400,
+                    "differentiation_element": "スカウトメールという「Essential」な課題に対し、「AI」という「Unique」な解決策を提示"
+                }
+            ],
+            "visual_content": {
+                "type": "image",
+                "title": "AIによる求人原稿作成 ビフォー・アフター",
+                "description": "左側（Before）: 人が書いた、非掲載リスクのある曖昧な原稿。右側（After）: AIが非掲載リスクを回避し、ペルソナに響くキーワードを盛り込んでリライトした原稿。",
+                "purpose": "AI活用の具体的な成果を視覚的に理解させ、権威性を高める"
+            },
+            "cta_placement": false,
+            "cta_details": null
+        },
+        {
+            "h2": "集客効果を3倍にするWebマーケティング連携戦略【当社の強み③】",
+            "section_number": 6,
+            "word_count_target": 1000,
+            "token_target": "590 (1000字 * 0.59)",
+            "psychological_phase": "phase2_understanding",
+            "psychological_goal": "「Webマーケ全般に強み」（File 0）という第3の強みを提示。各施策を「点」でなく「面」で捉える戦略的視点を提供し、他社（点での解説のみ）との格の違いを見せる。",
+            "neuroscience_element": "前頭前野処理: 複雑なWebマーケ戦略を「3つの連携パターン」に整理して解説。認知負荷3概念（Indeed+Google, Indeed+Meta, 全体連携）。",
+            "behavioral_element": "権威性 (Authority): Indeed運用会社やSEO会社にはない、「Webマーケティング全体」を俯瞰する高度な戦略（File 0）を提示し、専門家としての信頼を決定づける。",
+            "llmo_element": "「Google広告」「Meta広告」「連携」など、クライアントの強み（File 0）に関連するキーワードを配置。セクション独立性（連携戦略に特化）。",
+            "kgi_element": "CTA配置なし",
+            "subsections": [
+                {
+                    "h3": "連携1：Indeed（顕在層） × Googleリスティング広告（刈り取り）",
+                    "key_points": [
+                        "Indeedで「職種名」などで検索する顕在層にアプローチ",
+                        "一度サイトに来た求職者を、Googleのリマーケティング広告で追跡",
+                        "「〇〇（自社エージェント名）」での指名検索をGoogle広告で確実に刈り取る"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "Indeed",
+                            "Google広告",
+                            "リスティング広告"
+                        ],
+                        "standard": [
+                            "戦略",
+                            "キーワード"
+                        ]
+                    },
+                    "word_count_target": 300,
+                    "differentiation_element": "競合が触れない（File 3C）「IndeedとGoogleの連携」という具体策を提示"
+                },
+                {
+                    "h3": "連携2：Indeed（顕在層） × Meta広告（潜在層ナーチャリング）",
+                    "key_points": [
+                        "「今すぐ転職したい」層をIndeedで集客",
+                        "「良いところがあれば」という転職潜在層をFacebook/Instagram広告（Meta広告）で発掘",
+                        "Meta広告で獲得したリードをLINEやメルマガで「ナーチャリング」（競合ギャップ File 3B）"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "Indeed",
+                            "Meta広告",
+                            "Facebook",
+                            "Instagram"
+                        ],
+                        "standard": [
+                            "ナーチャリング"
+                        ]
+                    },
+                    "word_count_target": 350,
+                    "differentiation_element": "競合が触れない「Meta広告」と「ナーチャリング」の概念を導入"
+                },
+                {
+                    "h3": "連携3：オウンドメディア（SEO）× 全ての広告施策",
+                    "key_points": [
+                        "オウンドメディア（SEO）で獲得した求職者リスト（資産）を活用",
+                        "そのリストを元にGoogle広告やMeta広告で「類似オーディエンス」を作成し、広告配信",
+                        "広告とSEOの相乗効果でCPAを抑え、集客効果を最大化する"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "オウンドメディア",
+                            "SEO",
+                            "広告",
+                            "最大化"
+                        ]
+                    },
+                    "word_count_target": 300,
+                    "differentiation_element": "クライアントの強み（File 0）である「SEO」と「広告」を連携させる高度な戦略を提示"
+                }
+            ],
+            "visual_content": {
+                "type": "infographic",
+                "title": "人材紹介の集客を最大化するWebマーケティング連携図",
+                "description": "「認知（Meta広告）」→「興味・関心（SEO/オウンドメディア）」→「比較・検討（Indeed/求人ボックス）」→「応募（Googleリスティング/リマーケティング）」というファネルと、各施策がどう連携するかを示す全体図。",
+                "purpose": "複雑な連携戦略を視覚的に理解させ、納得感（前頭前野）を高める"
+            },
+            "cta_placement": false,
+            "cta_details": null
+        },
+        {
+            "h2": "スカウトメール集客（DB活用）の返信率を上げる5つのコツ",
+            "section_number": 7,
+            "word_count_target": 800,
+            "token_target": "472 (800字 * 0.59)",
+            "psychological_phase": "phase2_understanding",
+            "psychological_goal": "「スカウト」というEssentialキーワード（File 3B）を深掘りし、網羅性を担保しつつ、AI活用（H2-5）への繋がりを意識させる。",
+            "neuroscience_element": "前頭前野処理: 実践的な5つのコツを提示。認知負荷軽減のため、H3で「件名」「本文冒頭」「個別性」「送信時間」「DB選定」に分類。",
+            "behavioral_element": "社会的証明 (Social Proof): 「この件名で返信率がX%改善した事例」や「（H2-5で触れた）AIを使ったパーソナライズ」の有効性を訴求。",
+            "llmo_element": "「スカウト」「メール」「データベース」「返信率」のキーワードを網羅。実践的な「コツ」を箇条書きで提示。",
+            "kgi_element": "CTA配置なし",
+            "subsections": [
+                {
+                    "h3": "コツ1：開封される「件名」の作り方",
+                    "key_points": [
+                        "【NG例】「優良企業のご紹介」",
+                        "【OK例】「〇〇様のご経歴を拝見し、株式会社△△の□□職をご提案」",
+                        "個別性と具体性を件名に入れる"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "スカウト",
+                            "メール",
+                            "コツ"
+                        ]
+                    },
+                    "word_count_target": 150,
+                    "differentiation_element": "具体的なOK/NG例を提示"
+                },
+                {
+                    "h3": "コツ2：本文冒頭での「なぜあなたか」の明記",
+                    "key_points": [
+                        "本文冒頭で「レジュメの〇〇の部分に魅力を感じた」と記載",
+                        "テンプレート感を払拭することが最重要",
+                        "（H2-5のAIパーソナライズがここで活きる）"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "アプローチ",
+                            "ポイント"
+                        ],
+                        "standard": [
+                            "AI"
+                        ]
+                    },
+                    "word_count_target": 200,
+                    "differentiation_element": "AI活用セクション（H2-5）と内容をリンクさせる"
+                },
+                {
+                    "h3": "コツ3：主要データベース（ビズリーチ, マイナビ等）の特徴と使い分け",
+                    "key_points": [
+                        "ビズリーチ: ハイクラス層",
+                        "マイナビ/doda: ミドル層・若手",
+                        "自社のターゲット層に合わせたDB選定が重要"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "データベース",
+                            "ビズリーチ",
+                            "マイナビ",
+                            "doda"
+                        ]
+                    },
+                    "word_count_target": 200,
+                    "differentiation_element": "主要な固有名詞（File 3B）を網羅"
+                },
+                {
+                    "h3": "コツ4：返信率が上がる送信タイミング",
+                    "key_points": [
+                        "ターゲットの行動パターンを分析（例：ビジネスマンなら月曜朝、通勤時間）",
+                        "MAツール（File 3B）を使った送信予約の活用"
+                    ],
+                    "keywords_to_include": {
+                        "standard": [
+                            "MA",
+                            "分析"
+                        ]
+                    },
+                    "word_count_target": 100,
+                    "differentiation_element": "MAツールというUniqueキーワード（File 3B）に言及"
+                },
+                {
+                    "h3": "コツ5：スカウト後の面談率を高めるフォローアップ",
+                    "key_points": [
+                        "返信があった後の対応スピードが鍵",
+                        "日程調整の簡易化（EFOの概念）",
+                        "面談までの期待値醸成"
+                    ],
+                    "keywords_to_include": {
+                        "standard": [
+                            "面談",
+                            "EFO"
+                        ]
+                    },
+                    "word_count_target": 100,
+                    "differentiation_element": "集客の「後」のプロセス（面談率）にも言及"
+                }
+            ],
+            "visual_content": {
+                "type": "chart",
+                "title": "スカウトメール返信率 改善前後の比較",
+                "description": "「改善前（テンプレート送付）：返信率1.5%」→「改善後（AIでパーソナライズ）：返信率7.5%」を示すビフォーアフターグラフ。",
+                "purpose": "AI活用の有効性を社会的証明として提示する"
+            },
+            "cta_placement": false,
+            "cta_details": null
+        },
+        {
+            "h2": "オウンドメディア（自社サイト）集客とSEO戦略【当社の強み④】",
+            "section_number": 8,
+            "word_count_target": 1000,
+            "token_target": "590 (1000字 * 0.59)",
+            "psychological_phase": "phase2_understanding",
+            "psychological_goal": "「自社求人サイト制作」「オウンドメディアマーケティング」（File 0）という第4の強みを提示。中長期的な資産構築の重要性を理解させる。",
+            "neuroscience_element": "前頭前野処理: 「なぜ（Why）」「何を（What）」「どうする（How）」の論理展開。認知負荷3概念（必要性、SEO戦略、サイト制作）。",
+            "behavioral_element": "権威性 (Authority): サイト制作からSEO、広告運用までワンストップで対応できる（File 0）という、包括的な専門性を示す。",
+            "llmo_element": "「オウンドメディア」「SEO」「サイト」「コンテンツマーケティング」のキーワード（File 3B）を網羅。セクション独立性（SEO戦略に特化）。",
+            "kgi_element": "CTA配置なし",
+            "subsections": [
+                {
+                    "h3": "なぜ今、人材紹介会社にオウンドメディアが必要なのか？",
+                    "key_points": [
+                        "広告費高騰（CPA）からの脱却",
+                        "Indeed等のプラットフォーム依存からの脱却（リスク分散）",
+                        "自社の「専門性」をアピールするブランディング効果"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "オウンドメディア",
+                            "CPA",
+                            "リスク"
+                        ],
+                        "standard": [
+                            "ブランディング"
+                        ]
+                    },
+                    "word_count_target": 300,
+                    "differentiation_element": "オウンドメディアの必要性を「Indeed依存からのリスク分散」と定義"
+                },
+                {
+                    "h3": "人材紹介会社のためのSEOキーワード戦略",
+                    "key_points": [
+                        "「[業界] 転職 ノウハウ」「[職種] キャリアプラン」等の記事コンテンツ（コンテンツマーケティング）",
+                        "「[地域] × [職種] 求人」といった求人ページ自体のSEO",
+                        "ペルソナ（求職者）の悩みに答える記事の量産"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "SEO",
+                            "キーワード",
+                            "コンテンツ"
+                        ],
+                        "standard": [
+                            "コンテンツマーケティング"
+                        ]
+                    },
+                    "word_count_target": 350,
+                    "differentiation_element": "単なるブログ（記事）だけでなく、「求人ページ自体のSEO」にも言及"
+                },
+                {
+                    "h3": "【当社の強み】集客できる「自社求人サイト」制作のポイント",
+                    "key_points": [
+                        "Indeed等のクローリングに最適化されたサイト構造",
+                        "求職者が応募しやすいUI/UX（LPO/EFO）",
+                        "オウンドメディア（記事）と求人情報のシームレスな連携（File 0）"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "サイト制作",
+                            "Indeed",
+                            "LPO",
+                            "EFO"
+                        ]
+                    },
+                    "word_count_target": 300,
+                    "differentiation_element": "クライアントの強み（File 0）である「サイト制作」のノウハウを具体的に提示"
+                }
+            ],
+            "visual_content": {
+                "type": "image",
+                "title": "オウンドメディアと各集客施策の連携イメージ",
+                "description": "中央に「オウンドメディア（自社サイト）」を配置し、そこから「Indeedクローリング」「SEO流入」「広告のLP」などへ矢印が伸びるハブ＆スポーク図。",
+                "purpose": "オウンドメディアがWebマーケティングの「ハブ」であることを視覚的に示す"
+            },
+            "cta_placement": false,
+            "cta_details": null
+        },
+        {
+            "h2": "SNS（X, LinkedIn, TikTok）を活用した集客術",
+            "section_number": 9,
+            "word_count_target": 800,
+            "token_target": "472 (800字 * 0.59)",
+            "psychological_phase": "phase2_understanding",
+            "psychological_goal": "「SNS」というEssentialキーワード（File 3B）を深掘りし、特に競合が薄い「LinkedIn」「TikTok」の活用法を提示し、情報の網羅性と先進性を示す。",
+            "neuroscience_element": "前頭前野処理: 媒体ごとの特性を比較。認知負荷3概念（X, LinkedIn, TikTok）。",
+            "behavioral_element": "社会的証明 (Social Proof): 各SNSで成功している人材紹介会社のアカウント事例（ダミー）を紹介。",
+            "llmo_element": "「SNS」「X (Twitter)」「LinkedIn」「TikTok」のキーワード（File 3B）を網羅。セクション独立性（SNS活用に特化）。",
+            "kgi_element": "CTA配置なし",
+            "subsections": [
+                {
+                    "h3": "X（旧Twitter）戦略：キャリアアドバイザーの「個」で発信",
+                    "key_points": [
+                        "属人的なノウハウ（面接対策、業界裏話）が好まれる",
+                        "即時性が高く、トレンドに乗った発信が有効",
+                        "DMでのカジュアルなキャリア相談に繋げる"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "SNS",
+                            "X (Twitter)"
+                        ],
+                        "standard": [
+                            "ノウハウ",
+                            "相談"
+                        ]
+                    },
+                    "word_count_target": 250,
+                    "differentiation_element": "「個」での発信という具体的な戦略を提示"
+                },
+                {
+                    "h3": "LinkedIn戦略：ハイクラス・専門職へのアプローチ",
+                    "key_points": [
+                        "唯一のビジネス特化SNS（競合ギャップ File 3B）",
+                        "スカウト機能とSNS機能のハイブリッド",
+                        "専門性の高いコンテンツ（業界レポートなど）との相性が良い"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "LinkedIn",
+                            "専門"
+                        ],
+                        "standard": [
+                            "スカウト",
+                            "コンテンツ"
+                        ]
+                    },
+                    "word_count_target": 250,
+                    "differentiation_element": "競合が触れない「LinkedIn」の具体的な活用法を提示"
+                },
+                {
+                    "h3": "TikTok戦略：若年層・ブルーカラーへのリーチ",
+                    "key_points": [
+                        "ショート動画でのエンタメ的コンテンツ",
+                        "「仕事あるある」「転職失敗談」などが人気",
+                        "若年層や特定職種（例：製造、物流）に強い（競合ギャップ File 3B）"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "TikTok"
+                        ],
+                        "standard": [
+                            "動画",
+                            "ターゲット"
+                        ]
+                    },
+                    "word_count_target": 250,
+                    "differentiation_element": "競合が触れない「TikTok」の具体的な活用法を提示"
+                }
+            ],
+            "visual_content": {
+                "type": "table",
+                "title": "SNS媒体別 活用戦略マップ",
+                "description": "「X (Twitter)」「LinkedIn」「TikTok」「Facebook」の4媒体を、「メインターゲット」「相性の良い職種」「発信内容」「集客への導線」で比較する表。",
+                "purpose": "読者が自社のターゲットに合ったSNSを論理的に選べるようにする"
+            },
+            "cta_placement": false,
+            "cta_details": null
+        },
+        {
+            "h2": "その他の集客方法（リファラル・掘り起こし・ナーチャリング）",
+            "section_number": 10,
+            "word_count_target": 700,
+            "token_target": "413 (700字 * 0.59)",
+            "psychological_phase": "phase2_understanding",
+            "psychological_goal": "主要なWeb集客以外の手法も網羅し、特に競合ギャップである「ナーチャリング」（File 3B）の重要性を説く。",
+            "neuroscience_element": "前頭前野処理: 3つの異なる概念を整理。認知負荷3概念（リファラル、掘り起こし、ナーチャリング）。",
+            "behavioral_element": "権威性 (Authority): Web集客だけでなく、オフラインやCRM領域（File 3B）にも精通していることを示す。",
+            "llmo_element": "「リファラル」「掘り起こし」「ナーチャリング」のキーワード（File 3B）を網羅。セクション独立性。",
+            "kgi_element": "CTA配置なし",
+            "subsections": [
+                {
+                    "h3": "リファラル集客：最も決定率の高い手法",
+                    "key_points": [
+                        "既存の登録者や決定者からの「紹介」",
+                        "メリット: コストゼロ、信頼性の担保、高決定率",
+                        "施策: 紹介キャンペーン、満足度アンケートの実施"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "リファラル",
+                            "紹介",
+                            "コスト"
+                        ]
+                    },
+                    "word_count_target": 200,
+                    "differentiation_element": "施策として「キャンペーン」の具体例を提示"
+                },
+                {
+                    "h3": "過去リストの「掘り起こし」と「ナーチャリング」戦略",
+                    "key_points": [
+                        "過去の応募者・面談者は「無料の資産」",
+                        "CRM（File 3B）でデータを一元管理",
+                        "「今すぐ転職したい」わけではない層を、LINEやメルマガで定期的にフォロー（＝ナーチャリング）",
+                        "転職意欲が高まったタイミングで再アプローチ"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "掘り起こし",
+                            "ナーチャリング",
+                            "CRM",
+                            "LINE"
+                        ]
+                    },
+                    "word_count_target": 350,
+                    "differentiation_element": "競合ギャップ（File 3B）である「ナーチャリング」「CRM」の重要性を具体的に解説"
+                },
+                {
+                    "h3": "求職者送客サービス",
+                    "key_points": [
+                        "他社から求職者を紹介してもらうモデル",
+                        "メリット: 即効性、工数削減",
+                        "デメリット: 費用が高い、求職者の質がコントロールしにくい"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "送客サービス",
+                            "費用"
+                        ]
+                    },
+                    "word_count_target": 100,
+                    "differentiation_element": "網羅性のためのトピック"
+                }
+            ],
+            "visual_content": {
+                "type": "infographic",
+                "title": "求職者ナーチャリングのプロセス図",
+                "description": "「リード獲得（広告・SEO）」→「CRM/MAに登録」→「LINE/メルマガで関係構築」→「転職意欲が高まったタイミング」→「面談設定」という流れを示す図。",
+                "purpose": "競合が触れていない「ナーチャリング」の概念を視覚的に理解させる"
+            },
+            "cta_placement": false,
+            "cta_details": null
+        },
+        {
+            "h2": "集客を成功させるための重要ポイント（差別化・LPO/EFO）",
+            "section_number": 11,
+            "word_count_target": 1000,
+            "token_target": "590 (1000字 * 0.59)",
+            "psychological_phase": "phase2_understanding",
+            "psychological_goal": "手法（How）だけでなく、戦略（What）の重要性を説く。競合ギャップ（File 3B）である「差別化」「LPO/EFO」を解説し、専門性の高さを再度アピール。",
+            "neuroscience_element": "前頭前野処理: 戦略レイヤーの3つの重要概念を解説。認知負荷3概念（バリュープロポジション、ターゲット、CVR改善）。",
+            "behavioral_element": "権威性 (Authority): 手法論に終始する競合（File 3C）とは異なり、上流の戦略（差別化）から下流の改善（LPO/EFO）まで一気通貫で語れる専門性を示す。",
+            "llmo_element": "「差別化」「バリュープロポジション」「LPO」「EFO」「CVR」という競合ギャップキーワード（File 3B）を網羅。",
+            "kgi_element": "CTA配置なし（Final CTAの直前のセクションとして、期待感を高める）",
+            "subsections": [
+                {
+                    "h3": "ポイント1：手法の前に「自社の強み（バリュープロポジション）」を明確化する",
+                    "key_points": [
+                        "集客がうまくいかない根本原因は「他社との違い」がないこと",
+                        "「なぜ求職者は、他の大手ではなく貴社を選ぶのか？」",
+                        "「IT業界特化」「手厚い面談サポート」など、自社の価値（バリュープロポジション）を定義する"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "差別化",
+                            "バリュープロポジション"
+                        ],
+                        "standard": [
+                            "専門",
+                            "サポート"
+                        ]
+                    },
+                    "word_count_target": 300,
+                    "differentiation_element": "競合ギャップ（File 3B）である「バリュープロポジション」を戦略の根幹として提示"
+                },
+                {
+                    "h3": "ポイント2：ターゲット（ペルソナ）を明確にする",
+                    "key_points": [
+                        "「誰でもいい」という集客が一番集まらない",
+                        "自社の強み（ポイント1）を最も評価してくれるのは誰か？",
+                        "（H2-5で解説した）AIを活用し、ターゲットペルソナを具体化する"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "ペルソナ",
+                            "AI"
+                        ],
+                        "standard": [
+                            "ターゲット",
+                            "明確化"
+                        ]
+                    },
+                    "word_count_target": 300,
+                    "differentiation_element": "ペルソナ設定の重要性を再強調し、AI活用（強み）と結びつける"
+                },
+                {
+                    "h3": "ポイント3：集客数だけでなく「登録率（CVR）」を改善する（LPO/EFO）",
+                    "key_points": [
+                        "広告やSEOでサイトに人を集めても、登録フォームで離脱されては意味がない",
+                        "LPO（ランディングページ最適化）：魅力的なLPを作る",
+                        "EFO（エントリーフォーム最適化）：フォームの入力項目を最小限にする（競合ギャップ File 3B）",
+                        "CVRが1%→2%になれば、同じ広告費で成果は2倍になる"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "CVR",
+                            "LPO",
+                            "EFO"
+                        ],
+                        "standard": [
+                            "LP",
+                            "改善"
+                        ]
+                    },
+                    "word_count_target": 350,
+                    "differentiation_element": "競合ギャップ（File 3B）である「LPO/EFO」の重要性を具体的に解説"
+                }
+            ],
+            "visual_content": {
+                "type": "chart",
+                "title": "EFO（フォーム改善）によるCVR改善事例",
+                "description": "「改善前（入力15項目）：離脱率70%」→「改善後（入力5項目＋SNSログイン）：離脱率30%」を示すビフォーアフターグラフ。",
+                "purpose": "EFOという専門的な施策の重要性（CVRへのインパクト）を視覚的に示す"
+            },
+            "cta_placement": false,
+            "cta_details": null
+        },
+        {
+            "h2": "人材紹介の集客を支援する代理店の選び方【失敗しない5つの基準】",
+            "section_number": 12,
+            "word_count_target": 1000,
+            "token_target": "590 (1000字 * 0.59)",
+            "psychological_phase": "phase3_action",
+            "psychological_goal": "読者が行動（代理店選定）に移る際の「判断基準」を提示する。その基準を「当社の強み」と一致させ、合理的な選択として当社（への相談）を位置づける。",
+            "neuroscience_element": "線条体活性化（報酬予測）: 「失敗しない」というフレーズで安心感を、「5つの基準」で明確な行動指針（報酬）を提示。",
+            "behavioral_element": "権威性 (Authority) + 一貫性 (Consistency): 記事全体で解説した「当社の強み」を「代理店選びの基準」として再定義。読者がこの記事で得た知識（Phase 2）と、次の行動（Phase 3）に一貫性を持たせる。",
+            "llmo_element": "質問形式見出し、ナンバリング（5つの基準）、セクション独立性（代理店選定ガイドとして完結）",
+            "kgi_element": "**Final CTA (11500字位置) をこのセクション内に配置**。全てのノウハウと判断基準を提示し終え、読者の納得感が最大化したこのタイミングで、最後の行動（相談）を促す。CVR目標: 2.5% (File 0 KGI)。",
+            "subsections": [
+                {
+                    "h3": "基準1：Indeed等の「非掲載リスク」に精通しているか",
+                    "key_points": [
+                        "本記事で解説した「人材紹介特有の非掲載リスク」を理解しているか",
+                        "一般的な広告代理店では対応不可（File 3A）",
+                        "「非掲載リスクを抑えた運用」（File 0）の実績を確認する"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "代理店",
+                            "支援",
+                            "Indeed",
+                            "リスク"
+                        ]
+                    },
+                    "word_count_target": 200,
+                    "differentiation_element": "当社の最大の強み（File 0, 3C）を「選定基準1」に設定"
+                },
+                {
+                    "h3": "基準2：「AIの知見」を持ち、原稿作成や分析を効率化できるか",
+                    "key_points": [
+                        "古いノウハウに固執していないか",
+                        "AIを活用した「ペルソナ分析」「求人原稿作成」（File 0）を提案できるか",
+                        "工数削減と効果最大化の両方を実現できるか"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "AI",
+                            "ノウハウ",
+                            "効率化"
+                        ]
+                    },
+                    "word_count_target": 150,
+                    "differentiation_element": "当社の第2の強み（File 0, 3C）を「選定基準2」に設定"
+                },
+                {
+                    "h3": "基準3：「Webマーケティング全般」の戦略が描けるか",
+                    "key_points": [
+                        "Indeed運用「だけ」、SEO「だけ」の会社ではないか",
+                        "Google広告、Meta広告、オウンドメディア（File 0）を連携させた戦略的提案（H2-6）が可能か"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "Webマーケティング",
+                            "Google広告",
+                            "Meta広告",
+                            "戦略"
+                        ]
+                    },
+                    "word_count_target": 200,
+                    "differentiation_element": "当社の第3の強み（File 0, 3C）を「選定基準3」に設定"
+                },
+                {
+                    "h3": "基準4：人材紹介業界の「成功事例」が豊富か",
+                    "key_points": [
+                        "他業界での成功体験は通用しない",
+                        "「人材紹介業界で」「集客数を〇倍にした」という具体的な実績（社会的証明）",
+                        "同規模の会社の支援実績があるか（File 3A）"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "成功事例",
+                            "実績"
+                        ],
+                        "standard": [
+                            "専門",
+                            "同業他社"
+                        ]
+                    },
+                    "word_count_target": 150,
+                    "differentiation_element": "ペルソナが求める「社会的証明」（File 3A）を選定基準に"
+                },
+                {
+                    "h3": "基準5：オウンドメディア（自社サイト）制作まで対応可能か",
+                    "key_points": [
+                        "集客の「受け皿」であるサイトが古いままでは効果半減",
+                        "Indeed連携やSEO、LPO/EFO（H2-11）を理解したサイト制作（File 0）ができるか",
+                        "集客からサイト改善までワンストップで任せられるか"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "オウンドメディア",
+                            "サイト制作",
+                            "LPO",
+                            "EFO"
+                        ]
+                    },
+                    "word_count_target": 200,
+                    "differentiation_element": "当社の第4の強み（File 0）を「選定基準4」に設定"
+                }
+            ],
+            "visual_content": {
+                "type": "table",
+                "title": "失敗しない代理店選び 5つのチェックリスト",
+                "description": "「基準1：非掲載リスク対応」「基準2：AI活用」「基準3：Webマーケ連携」「基準4：業界実績」「基準5：サイト制作」の5項目を、「一般的な代理店」と「人材紹介特化の専門代理店（＝当社）」で比較する表。",
+                "purpose": "読者が「当社に相談すべき」と論理的に結論付けられるよう（前頭前野）、比較情報を提示する"
+            },
+            "cta_placement": true,
+            "cta_details": {
+                "type": "final",
+                "position_word_count": 11500,
+                "text": "人材紹介の集客について相談する",
+                "url": "https://crosslink.jp.net/kyujinnavi/kyujin_lp/",
+                "offer": "（File 0で指定されたデフォルトCTA）",
+                "expected_cvr": "2.5% (File 0 KGI目標)"
+            }
+        },
+        {
+            "h2": "人材紹介の集客に関するよくある質問（FAQ）",
+            "section_number": 13,
+            "word_count_target": 300,
+            "token_target": "177 (300字 * 0.59)",
+            "psychological_phase": "phase3_action",
+            "psychological_goal": "行動（相談）直前の最後の障壁（疑問・不安）を解消する。",
+            "neuroscience_element": "前頭前野処理: Q&A形式で、読者が抱く可能性のある残りの疑問を論理的に解消する。",
+            "behavioral_element": "好意 (Liking): 読者の疑問を先回りして答えることで、「親切な会社だ」という印象を与え、相談へのハードルを下げる。",
+            "llmo_element": "FAQスキーマに最適化されたQ&A形式。セクション独立性（FAQとして完結）。",
+            "kgi_element": "CTA配置なし（直前のH2-12でFinal CTAを配置済み）",
+            "subsections": [
+                {
+                    "h3": "Q1. 費用（コスト）の目安はどれくらいですか？",
+                    "key_points": [
+                        "施策（Indeed運用のみ、Webマーケ全般、サイト制作）により大きく異なる",
+                        "月額XX万円～が目安だが、重要なのはCPA（応募単価）とROI（投資対効果）",
+                        "無料相談で貴社の状況に合わせた見積もりを提示可能"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "費用",
+                            "コスト",
+                            "CPA"
+                        ]
+                    },
+                    "word_count_target": 100,
+                    "differentiation_element": "「無料相談」へ誘導し、行動障壁（費用不安）を解消"
+                },
+                {
+                    "h3": "Q2. どのくらいの期間で成果が出ますか？",
+                    "key_points": [
+                        "Indeed運用やリスティング広告は比較的早く（1〜2ヶ月）、SEOは中長期的（6ヶ月〜）",
+                        "非掲載リスクの解消は、最短1週間で応募数が回復するケースもある"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "期間",
+                            "成果"
+                        ]
+                    },
+                    "word_count_target": 100,
+                    "differentiation_element": "「非掲載リスク解消」という即時性の高いメリットを提示"
+                },
+                {
+                    "h3": "Q3. 以前、別の代理店で失敗したのですが...",
+                    "key_points": [
+                        "その代理店は「人材紹介特有の非掲載リスク」を理解していましたか？（File 3A）",
+                        "私たちは「人材紹介領域に特化」（File 0）し、非掲載リスク回避とAI活用を強みとしています。まずは無料相談で違いを実感してください。"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "代理店",
+                            "失敗"
+                        ],
+                        "standard": [
+                            "特化",
+                            "専門"
+                        ]
+                    },
+                    "word_count_target": 100,
+                    "differentiation_element": "ペルソナの「過去の失敗」（File 3A）に寄り添い、当社の優位性（特化）を再度強調"
+                }
+            ],
+            "visual_content": null,
+            "cta_placement": false,
+            "cta_details": null
+        },
+        {
+            "h2": "まとめ：非掲載リスクを抑え、安定した集客基盤を構築しよう",
+            "section_number": 14,
+            "word_count_target": 200,
+            "token_target": "118 (200字 * 0.59)",
+            "psychological_phase": "phase3_action",
+            "psychological_goal": "記事全体の要点を再確認させ、行動（相談）への最後の一押しをする。",
+            "neuroscience_element": "線条体活性化（報酬予測）: 「安定した集客基盤」という、読者が最も望む未来（報酬）を提示して締めくくる。",
+            "behavioral_element": "一貫性 (Consistency): 記事を読み終えた（コミットメント）読者に対し、次の論理的なステップ（相談）は、記事で提示した問題を解決する一貫した行動であると促す。",
+            "llmo_element": "結論（まとめ）セクション。主要な差別化ポイント（非掲載リスク、AI）を再度強調。トークン数約118。",
+            "kgi_element": "CTA配置なし（File 0で指定された3箇所以外には配置しない）",
+            "subsections": [
+                {
+                    "h3": "本記事のまとめ",
+                    "key_points": [
+                        "人材紹介の集客は「非掲載リスク」の回避が最優先課題",
+                        "Indeed、広告、SEO、SNSは「連携」させることで効果が最大化する",
+                        "AI活用は、原稿作成・スカウトの質と効率を劇的に改善する",
+                        "これらの課題を解決する「人材紹介特化」の専門家への相談が成功の鍵"
+                    ],
+                    "keywords_to_include": {
+                        "essential": [
+                            "人材紹介",
+                            "集客",
+                            "リスク回避",
+                            "AI",
+                            "戦略"
+                        ]
+                    },
+                    "word_count_target": 200,
+                    "differentiation_element": "記事の3大テーマ（リスク回避、AI、連携戦略）を再度強調し、相談（CV）への動機を正当化する"
+                }
+            ],
+            "visual_content": null,
+            "cta_placement": false,
+            "cta_details": null
+        }
+    ],
+    "cta_strategy": {
+        "total_cta_count": 3,
+        "ctas": [
+            {
+                "type": "early",
+                "position": "650字前後 (H2-1: 課題提起セクション内)",
+                "offer": "人材紹介のLPへ誘導 (File 0)",
+                "text": "人材紹介の集客について相談する",
+                "url": "https://crosslink.jp.net/kyujinnavi/kyujin_lp/",
+                "psychological_barrier": "中（課題が明確化し、すぐにでも解決策が欲しい層向け）",
+                "expected_cvr": "2.5% (File 0 KGI目標)",
+                "keywords": [
+                    "相談する",
+                    "人材紹介",
+                    "集客"
+                ]
+            },
+            {
+                "type": "mid",
+                "position": "2800字前後 (H2-3: 非掲載リスク解決策の提示セクション内)",
+                "offer": "人材紹介のLPへ誘導 (File 0)",
+                "text": "人材紹介の集客について相談する",
+                "url": "https://crosslink.jp.net/kyujinnavi/kyujin_lp/",
+                "psychological_barrier": "中（最大の課題の解決策を読み、専門性を確信した層向け）",
+                "expected_cvr": "2.5% (File 0 KGI目標)",
+                "keywords": [
+                    "相談する",
+                    "非掲載リスク",
+                    "Indeed"
+                ]
+            },
+            {
+                "type": "final",
+                "position": "11500字前後 (H2-12: 代理店選定基準の提示セクション内)",
+                "offer": "人材紹介のLPへ誘導 (File 0)",
+                "text": "人材紹介の集客について相談する",
+                "url": "https://crosslink.jp.net/kyujinnavi/kyujin_lp/",
+                "psychological_barrier": "低（全ての論拠を読み終え、当社を選ぶ合理的理由が揃った層向け）",
+                "expected_cvr": "2.5% (File 0 KGI目標)",
+                "keywords": [
+                    "相談する",
+                    "専門家",
+                    "AI",
+                    "戦略"
+                ]
+            }
+        ],
+        "total_expected_cvr": "2.5% (File 0 KGI目標)"
+    },
+    "keyword_distribution_summary": {
+        "main_keyword": {
+            "keyword": "人材紹介 集客",
+            "target_density": 1.8,
+            "placement_strategy": "タイトル、メタディスクリプション、導入部、各H2見出し（適宜）、まとめに配置。全体に自然に分散させる。",
+            "expected_occurrences": "約212回 (11800字 * 1.8%)"
+        },
+        "essential_keywords_count": 23,
+        "standard_keywords_count": 68,
+        "unique_keywords_count": 41,
+        "total_keywords_used": 132,
+        "strategy": "Essentialキーワード(File 3B)は全セクションで網羅。Standardキーワード(File 3B)はPhase 2で網羅。Uniqueキーワード（AI, ナーチャリング, LPO/EFO, TikTok等）(File 3B)を差別化セクション（H2-5, H2-8, H2-9, H2-10, H2-11）で意図的に使用する。"
+    },
+    "visual_content_plan": {
+        "total_visual_count": 8,
+        "visuals": [
+            {
+                "type": "chart",
+                "title": "人材紹介会社が抱える集客課題TOP3",
+                "section": "H2-1",
+                "purpose": "課題可視化（扁桃体刺激）",
+                "description": "「1位: Indeed等の非掲載リスク（45%）」などを示す円グラフ"
+            },
+            {
+                "type": "table",
+                "title": "人材紹介の主要集客方法9選 比較一覧表",
+                "section": "H2-2",
+                "purpose": "比較検討（前頭前野処理）",
+                "description": "コスト、即効性、難易度、リスクで9手法を比較"
+            },
+            {
+                "type": "image",
+                "title": "Indeed非掲載リスク回避 OK例 vs NG例",
+                "section": "H2-3",
+                "purpose": "理解促進（権威性）",
+                "description": "「人材紹介である旨の明記」の正しい表記位置を比較"
+            },
+            {
+                "type": "table",
+                "title": "Indeed vs 求人ボックス vs スタンバイ 徹底比較",
+                "section": "H2-4",
+                "purpose": "比較検討（前頭前野処理）",
+                "description": "ユーザー層、リスク、費用体系で3媒体を比較"
+            },
+            {
+                "type": "image",
+                "title": "AIによる求人原稿作成 ビフォー・アフター",
+                "section": "H2-5",
+                "purpose": "効果の可視化（権威性）",
+                "description": "AIがリライトした原稿の改善例"
+            },
+            {
+                "type": "infographic",
+                "title": "人材紹介の集客を最大化するWebマーケティング連携図",
+                "section": "H2-6",
+                "purpose": "戦略の可視化（権威性）",
+                "description": "Indeed, Google, Meta, SEOが連携するファネル図"
+            },
+            {
+                "type": "infographic",
+                "title": "求職者ナーチャリングのプロセス図",
+                "section": "H2-10",
+                "purpose": "理解促進（競合ギャップ）",
+                "description": "リード獲得から面談設定までのナーチャリングフロー"
+            },
+            {
+                "type": "table",
+                "title": "失敗しない代理店選び 5つのチェックリスト",
+                "section": "H2-12",
+                "purpose": "行動促進（線条体）",
+                "description": "「一般的な代理店」と「当社」を5つの基準で比較"
+            }
+        ]
+    },
+    "differentiation_implementation": {
+        "non_listing_risk_avoidance": {
+            "element": "Indeed/求人ボックスの非掲載リスク回避ノウハウ (File 0, 3C)",
+            "sections": [
+                "導入部",
+                "H2-1",
+                "H2-3",
+                "H2-12"
+            ],
+            "implementation_details": "H2-1でペルソナ最大の課題として定義。H2-3で1500字を使い、具体的な回避策（表記位置など）を徹底解説。H2-12で代理店選定の最重要基準として設定。",
+            "impact": "競合が0%（File 3C）しか触れていない最大の差別化ポイント。ペルソナの「損失回避」に直結し、圧倒的な信頼を獲得。"
+        },
+        "ai_expertise": {
+            "element": "AIを活用した集客（求人原稿・スカウト文面作成） (File 0, 3C)",
+            "sections": [
+                "導入部",
+                "H2-5",
+                "H2-12"
+            ],
+            "implementation_details": "H2-5で1500字を使い、競合が触れない（File 3C）具体的なAI活用法（ペルソナ分析、非掲載リスク回避原稿作成、スカウト文面パーソナライズ）を解説。H2-12で代理店選定基準として設定。",
+            "impact": "競合のAI言及率の低さ（File 3C）を突き、最新のソリューションを提示。先進性と効率化（工数削減）をアピール。"
+        },
+        "web_marketing_integration": {
+            "element": "Webマーケティング全般の連携戦略（Google/Meta広告・SEO） (File 0, 3C)",
+            "sections": [
+                "H2-6",
+                "H2-8",
+                "H2-12"
+            ],
+            "implementation_details": "H2-6で「点」（Indeed運用のみ）ではなく「面」（Webマーケ全体）の連携戦略（Indeed×Google, Indeed×Meta, SEO×広告）を提示。H2-8でSEOとサイト制作のノウハウ（File 0）を解説。",
+            "impact": "Indeed運用のみに終始する競合（File 3C）と異なり、包括的な集客改善（CPA最適化、ナーチャリング）を提案できる専門性を示す。"
+        },
+        "competitor_gap_coverage": {
+            "element": "競合ギャップキーワード（LPO/EFO, ナーチャリング, TikTok, LinkedIn） (File 3B)",
+            "sections": [
+                "H2-9",
+                "H2-10",
+                "H2-11"
+            ],
+            "implementation_details": "競合（File 3C）がカバーしていない「LPO/EFO」（H2-11）、「ナーチャリング/CRM」（H2-10）、「LinkedIn/TikTok」（H2-9）をそれぞれセクションを設けて解説。",
+            "impact": "検索意図の「網羅性」を競合以上に満たし、より専門的で詳細な情報を提供しているとGoogleと読者に認識させる。"
+        }
+    },
+    "quality_targets": {
+        "reading_time_minutes": 30,
+        "readability_level": "中級〜上級（JLPT N2相当。人材紹介業界の専門用語を含むが、平易に解説）",
+        "target_audience": "中小人材紹介会社の事業責任者・集客担当者（ペルソナ File 3A）",
+        "writing_style_guidelines": [
+            "結論ファースト（各セクション冒頭で結論を提示）",
+            "ペルソナ（File 3A）の課題（特に非掲載リスク）に強く共感するトーン",
+            "断定的な表現（「〜です」「〜が重要です」）で専門性（権威性）を担保",
+            "1文は50文字以内を目安に、認知負荷を下げる",
+            "箇条書き、太字を多用し、視覚的な読みやすさを確保"
+        ],
+        "keyword_density": {
+            "main_keyword": "1.8%",
+            "essential_keywords": "0.5-1.0% each",
+            "unique_keywords": "各セクションで最低1回使用"
+        },
+        "link_strategy": {
+            "internal_links": 3,
+            "external_links": 5
+        }
+    }
+}

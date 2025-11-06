@@ -1,0 +1,103 @@
+{
+    "project_date": "2025-11-06",
+    "business_info": {
+        "business_content": "Indeed・求人ボックス・スタンバイといった求人広告運用支援（人材紹介領域に特化）",
+        "target_cv": "問い合わせ獲得",
+        "target_audience": "人材紹介会社の担当者（年齢・役職は様々）",
+        "company_strengths": "Indeed・求人ボックスなどの運用に精通しており、特に人材紹介領域での「非掲載リスクを抑えた運用」が可能。Indeedでは「人材紹介である旨の明記」や「表記位置の明確化」など多くの非掲載リスクが存在するが、当社は豊富な運用経験に基づきこれらを回避。また、注力案件への予算最適化など、戦略的な運用提案ができる。AIの知見もあり、求人原稿の作成などの文章の作成は強い。ペルソナの作成から文章作成、求職者の心理分析などが可能。自社求人サイトの制作についても知見あり、オウンドメディアのマーケティングも可能。Google広告やメタ広告にも精通していて、Webマーケティング全般に強みあり。"
+    },
+    "keyword_info": {
+        "main_keyword": "人材紹介 集客",
+        "search_volume": 1000,
+        "competition": "高",
+        "related_keywords": [
+            {
+                "keyword": "人材紹介 集客 方法",
+                "volume": 500
+            },
+            {
+                "keyword": "人材紹介 集客 課題",
+                "volume": 500
+            },
+            {
+                "keyword": "人材紹介 集客 成功事例",
+                "volume": 100
+            }
+        ]
+    },
+    "strategy": {
+        "type": "standard",
+        "child_articles": []
+    },
+    "target_word_count": 12000,
+    "cta_specification": {
+        "design_type": "single",
+        "single_cta": {
+            "url": "https://crosslink.jp.net/kyujinnavi/kyujin_lp/",
+            "text": "人材紹介の集客について相談する",
+            "description": "人材紹介のLPへ誘導する",
+            "placement": {
+                "early": 650,
+                "mid": 2800,
+                "final": "11500"
+            }
+        },
+        "staged_cta": {
+            "early": {
+                "url": null,
+                "text": null,
+                "description": null,
+                "position": 650
+            },
+            "mid": {
+                "url": null,
+                "text": null,
+                "description": null,
+                "position": 2800
+            },
+            "final": {
+                "url": null,
+                "text": null,
+                "description": null,
+                "position": "11500"
+            }
+        }
+    },
+    "article_specifications": {
+        "max_word_count": 12000,
+        "target_word_count": "8,000〜12,000字",
+        "writing_style": "結論ファースト（各セクション冒頭で結論提示）",
+        "redundancy_check": "記事完成後に冗長・重複箇所を指摘し添削",
+        "phase_distribution": {
+            "phase1": "1,000〜1,500字（不安喚起）",
+            "phase2": "8,000〜9,000字（解決策提示・競合優位性）",
+            "phase3": "1,000〜1,500字（行動促進）"
+        }
+    },
+    "four_pillars_evaluation": {
+        "neuroscience": {
+            "phase": "Phase 2",
+            "score": 50,
+            "rationale": "Phase 1（課題認識）とPhase 2（比較検討）の中間に位置するキーワード。記事内でPhase 1の不安（扁桃体）を刺激しつつ、Phase 2の論理的評価（前頭前野）に応える構成が最適です。"
+        },
+        "behavioral_economics": {
+            "applicable_principles": [
+                "損失回避",
+                "社会的証明",
+                "権威性"
+            ],
+            "score": 80,
+            "rationale": "貴社の強みである「非掲載リスクを抑えた運用」は、「損失回避」の心理トリガーに直結します。「AIによる求人原稿作成」や「Webマーケ全般の強み」は「権威性」を示しやすく、高いCVRが期待できます。"
+        },
+        "llmo": {
+            "citation_probability": "medium",
+            "score": 65,
+            "rationale": "キーワード自体は質問形式ではありませんが、「〜とは」「〜方法」といったサブトピックを内包しており、記事構成次第でAIの回答に引用される可能性（引用可能性：中）を高めることが可能です。"
+        },
+        "kgi": {
+            "expected_cvr": "2.5%",
+            "score": 70,
+            "rationale": "検索ボリューム(100-1000)とCVR(2.5%)のバランスが良く、安定した問い合わせ獲得（KGI）が見込めます。競合性は「高」ですが、貴社の強みを明確に打ち出すことで、競合優位性を確保できます。"
+        }
+    }
+}
